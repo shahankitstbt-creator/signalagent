@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T01:22:04.320Z",
+  "generatedAt": "2026-12-01T02:57:25.277Z",
   "date": "2026-12-01",
   "timeframe": "intraday",
   "label": "Intraday 1h",
@@ -46,15 +46,15 @@
           "name": "Nifty 50",
           "mtf": {
             "symbol": "NIFTY",
-            "spot": 25607.2,
+            "spot": 26150.55,
             "aligned": "LONG",
-            "net": 6,
-            "longs": 6,
+            "net": 5,
+            "longs": 5,
             "shorts": 0,
-            "phase": "MARKUP",
+            "phase": "DISTRIBUTION",
             "phaseCount": {
-              "DISTRIBUTION": 1,
-              "MARKUP": 9
+              "DISTRIBUTION": 2,
+              "MARKUP": 8
             },
             "timeframes": [
               {
@@ -288,59 +288,52 @@
               },
               {
                 "tf": "1D",
-                "dir": "LONG",
-                "phase": "MARKUP",
-                "score": 5,
+                "dir": "NEUTRAL",
+                "phase": "DISTRIBUTION",
+                "score": 1,
                 "trend": 5,
-                "dist": 0,
+                "dist": 4,
                 "accu": 0,
-                "entry": 25607.2,
-                "sl": 25073.27,
-                "targets": [
-                  26319.11,
-                  26853.04,
-                  27386.97
-                ],
-                "etaDates": [
-                  "2026-12-04",
-                  "2026-12-08",
-                  "2026-12-10"
-                ],
-                "rr": 1.33,
-                "poc": 24133.91,
-                "vah": 24562.84,
-                "val": 23228.39,
-                "vwap": 23798.96,
-                "rsi": 66,
+                "entry": 26150.55,
+                "sl": null,
+                "targets": null,
+                "etaDates": null,
+                "rr": null,
+                "poc": 24115.59,
+                "vah": 24562.29,
+                "val": 23172.56,
+                "vwap": 23921.51,
+                "rsi": 71,
                 "fib": "38.2%",
-                "reason": "markup — trend up, no distribution yet · rising EMA stack"
+                "reason": "⚠️ DISTRIBUTION — smart money selling into the rally · overbought & 3.0×ATR above mean → exhaustion / distribution risk · bearish divergence (price HH, RSI 71 lower) → buyers weakening · rising EMA stack"
               }
             ]
           },
           "directional": {
-            "direction": "NEUTRAL",
-            "dirTone": "flat",
-            "D": -2,
-            "grade": "B",
-            "conviction": 64,
-            "optionPlay": "No directional edge — range 25800–26500. Wait for a break or sell premium.",
+            "direction": "BEARISH",
+            "dirTone": "down",
+            "D": -3,
+            "grade": "A",
+            "conviction": 71,
+            "optionPlay": "Buy NIFTY 26150 PE (01DEC2026 for the move; 29JUN2027 monthly for positional)",
             "spot": 26150.55,
             "entry": 26150.55,
-            "sl": null,
+            "sl": 26500,
             "targets": [
-              25800,
-              26500
+              25889,
+              25497,
+              25105
             ],
             "resistance": 26500,
             "support": 25800,
-            "rsi": 66,
+            "rsi": 71,
             "positioning": [
               {
                 "expiry": "29DEC2026",
                 "daysOut": 28,
                 "resistance": 27000,
                 "support": 25500,
-                "pcr": 0.92
+                "pcr": 0.93
               },
               {
                 "expiry": "23FEB2027",
@@ -354,20 +347,21 @@
                 "daysOut": 210,
                 "resistance": 27000,
                 "support": 25500,
-                "pcr": 0.66
+                "pcr": 0.65
               }
             ],
             "note": "ATM option ≈ 0.5 delta → premium moves ~half the index points. Far expiry shows where big money is building. Enter on confirmation / at next open.",
             "reasons": [
-              "PCR 0.61 — calls written (resistance above)",
+              "PCR 0.62 — calls written (resistance above)",
+              "RSI 71 at 20-day high — stretched (distribution risk)",
               "OI walls (01DEC2026): resistance 26500 (max call OI) · support 25800 (max put OI)",
-              "📅 ~28d out (29DEC): big call OI 27000 · put floor 25500 · PCR 0.92 — medium-term range",
+              "📅 ~28d out (29DEC): big call OI 27000 · put floor 25500 · PCR 0.93 — medium-term range",
               "📅 ~84d out (23FEB): big call OI 27000 · put floor 25000 · PCR 1.26 — medium-term support building",
-              "📅 ~210d out (29JUN): big call OI 27000 · put floor 25500 · PCR 0.66 — medium-term cap building",
-              "Far-month smart money CAPPING upside — call-writing PCR 0.66 at 27000 (medium-term bearish)"
+              "📅 ~210d out (29JUN): big call OI 27000 · put floor 25500 · PCR 0.65 — medium-term cap building",
+              "Far-month smart money CAPPING upside — call-writing PCR 0.65 at 27000 (medium-term bearish)"
             ]
           },
-          "spot": 25607.2,
+          "spot": 26150.55,
           "aligned": "LONG"
         },
         {
@@ -377,15 +371,15 @@
           "name": "Bank Nifty",
           "mtf": {
             "symbol": "BANKNIFTY",
-            "spot": 63040.9,
+            "spot": 64787.15,
             "aligned": "LONG",
-            "net": 8,
-            "longs": 8,
+            "net": 7,
+            "longs": 7,
             "shorts": 0,
-            "phase": "MARKUP",
+            "phase": "DISTRIBUTION",
             "phaseCount": {
-              "DISTRIBUTION": 1,
-              "MARKUP": 9
+              "DISTRIBUTION": 2,
+              "MARKUP": 8
             },
             "timeframes": [
               {
@@ -635,59 +629,52 @@
               },
               {
                 "tf": "1D",
-                "dir": "LONG",
-                "phase": "MARKUP",
-                "score": 4,
+                "dir": "NEUTRAL",
+                "phase": "DISTRIBUTION",
+                "score": 0,
                 "trend": 4,
-                "dist": 0,
+                "dist": 4,
                 "accu": 0,
-                "entry": 63040.9,
-                "sl": 61408.49,
-                "targets": [
-                  65217.44,
-                  66849.85,
-                  68482.25
-                ],
-                "etaDates": [
-                  "2026-12-04",
-                  "2026-12-08",
-                  "2026-12-10"
-                ],
-                "rr": 1.33,
-                "poc": 57698.11,
-                "vah": 58530.92,
-                "val": 54533.44,
-                "vwap": 57763.62,
-                "rsi": 66,
+                "entry": 64787.15,
+                "sl": null,
+                "targets": null,
+                "etaDates": null,
+                "rr": null,
+                "poc": 57592.3,
+                "vah": 58367.93,
+                "val": 54644.94,
+                "vwap": 58043.32,
+                "rsi": 72,
                 "fib": "38.2%",
-                "reason": "markup — trend up, no distribution yet · rising EMA stack"
+                "reason": "⚠️ DISTRIBUTION — smart money selling into the rally · overbought & 3.2×ATR above mean → exhaustion / distribution risk · bearish divergence (price HH, RSI 72 lower) → buyers weakening · rising EMA stack"
               }
             ]
           },
           "directional": {
-            "direction": "NEUTRAL",
-            "dirTone": "flat",
-            "D": -2,
-            "grade": "B",
-            "conviction": 64,
-            "optionPlay": "No directional edge — range 65000–65000. Wait for a break or sell premium.",
+            "direction": "BEARISH",
+            "dirTone": "down",
+            "D": -3,
+            "grade": "A",
+            "conviction": 71,
+            "optionPlay": "Buy BANKNIFTY 64800 PE (29DEC2026 for the move; 29JUN2027 monthly for positional)",
             "spot": 64787.15,
             "entry": 64787.15,
-            "sl": null,
+            "sl": 65305,
             "targets": [
-              65000,
-              65000
+              64139,
+              63167,
+              62196
             ],
             "resistance": 65000,
             "support": 65000,
-            "rsi": 66,
+            "rsi": 71,
             "positioning": [
               {
                 "expiry": "23FEB2027",
                 "daysOut": 84,
                 "resistance": 65000,
                 "support": 63000,
-                "pcr": 1.52
+                "pcr": 1.49
               },
               {
                 "expiry": "29JUN2027",
@@ -698,13 +685,14 @@
             "note": "ATM option ≈ 0.5 delta → premium moves ~half the index points. Far expiry shows where big money is building. Enter on confirmation / at next open.",
             "reasons": [
               "PCR 0.65 — calls written (resistance above)",
+              "RSI 71 at 20-day high — stretched (distribution risk)",
               "OI walls (29DEC2026): resistance 65000 (max call OI) · support 65000 (max put OI)",
-              "📅 ~84d out (23FEB): big call OI 65000 · put floor 63000 · PCR 1.52 — medium-term support building",
+              "📅 ~84d out (23FEB): big call OI 65000 · put floor 63000 · PCR 1.49 — medium-term support building",
               "📅 ~210d out (29JUN): big call OI undefined · put floor undefined · PCR 0 — medium-term cap building",
               "Far-month smart money CAPPING upside — call-writing PCR 0 at undefined (medium-term bearish)"
             ]
           },
-          "spot": 63040.9,
+          "spot": 64787.15,
           "aligned": "LONG"
         },
         {
@@ -714,7 +702,7 @@
           "name": "Gold (Spot XAU/USD)",
           "mtf": {
             "symbol": "GOLD",
-            "spot": 3609.85,
+            "spot": 3615.72,
             "aligned": "SHORT",
             "net": -4,
             "longs": 0,
@@ -733,18 +721,18 @@
                 "trend": -1,
                 "dist": 0,
                 "accu": 0,
-                "entry": 3609.85,
+                "entry": 3615.72,
                 "sl": null,
                 "targets": null,
                 "etaDates": null,
                 "rr": null,
-                "poc": 3617.97,
-                "vah": 3657.63,
-                "val": 3599.46,
-                "vwap": 3612.85,
-                "rsi": 50,
-                "fib": "61.8%",
-                "reason": "at 61.8% Fib 3651.61"
+                "poc": 3625.91,
+                "vah": 3657.67,
+                "val": 3619.55,
+                "vwap": 3620.73,
+                "rsi": 52,
+                "fib": "38.2%",
+                "reason": "at 38.2% Fib 3649.01"
               },
               {
                 "tf": "35m",
@@ -754,12 +742,12 @@
                 "trend": -3,
                 "dist": 0,
                 "accu": 0,
-                "entry": 3609.85,
-                "sl": 3631.33,
+                "entry": 3615.72,
+                "sl": 3638.79,
                 "targets": [
-                  3581.22,
-                  3559.74,
-                  3538.26
+                  3584.96,
+                  3561.88,
+                  3538.81
                 ],
                 "etaDates": [
                   "2026-12-02",
@@ -767,13 +755,13 @@
                   "2026-12-02"
                 ],
                 "rr": 1.33,
-                "poc": 3616.51,
-                "vah": 3661.6,
-                "val": 3522.85,
-                "vwap": 3619.64,
-                "rsi": 47,
-                "fib": "78.6%",
-                "reason": "markdown — trend down, no accumulation yet · at 78.6% Fib 3650.49"
+                "poc": 3627.18,
+                "vah": 3672.27,
+                "val": 3533.52,
+                "vwap": 3627.19,
+                "rsi": 48,
+                "fib": "61.8%",
+                "reason": "markdown — trend down, no accumulation yet · falling EMA stack · at 61.8% Fib 3648.17"
               },
               {
                 "tf": "45m",
@@ -783,12 +771,12 @@
                 "trend": -3,
                 "dist": 0,
                 "accu": 0,
-                "entry": 3609.85,
-                "sl": 3634.91,
+                "entry": 3615.72,
+                "sl": 3643.45,
                 "targets": [
-                  3576.43,
-                  3551.37,
-                  3526.31
+                  3578.75,
+                  3551.02,
+                  3523.3
                 ],
                 "etaDates": [
                   "2026-12-02",
@@ -796,13 +784,13 @@
                   "2026-12-02"
                 ],
                 "rr": 1.33,
-                "poc": 3623.44,
-                "vah": 3647.73,
-                "val": 3515.91,
-                "vwap": 3622.61,
+                "poc": 3634.11,
+                "vah": 3658.4,
+                "val": 3533.52,
+                "vwap": 3632.67,
                 "rsi": 47,
-                "fib": "61.8%",
-                "reason": "markdown — trend down, no accumulation yet · at 61.8% Fib 3660.48"
+                "fib": "78.6%",
+                "reason": "markdown — trend down, no accumulation yet · at 78.6% Fib 3638.39"
               },
               {
                 "tf": "75m",
@@ -812,16 +800,16 @@
                 "trend": -1,
                 "dist": 0,
                 "accu": 0,
-                "entry": 3609.85,
+                "entry": 3615.72,
                 "sl": null,
                 "targets": null,
                 "etaDates": null,
                 "rr": null,
-                "poc": 3626.45,
-                "vah": 3686.98,
-                "val": 3466.88,
-                "vwap": 3564.95,
-                "rsi": 50,
+                "poc": 3637.12,
+                "vah": 3686.64,
+                "val": 3477.55,
+                "vwap": 3578.56,
+                "rsi": 49,
                 "fib": "38.2%",
                 "reason": "at 38.2% Fib 3625.3"
               },
@@ -833,16 +821,16 @@
                 "trend": -1,
                 "dist": 0,
                 "accu": 0,
-                "entry": 3609.85,
+                "entry": 3615.72,
                 "sl": null,
                 "targets": null,
                 "etaDates": null,
                 "rr": null,
-                "poc": 3630.8,
-                "vah": 3731.39,
-                "val": 3459.19,
-                "vwap": 3562.91,
-                "rsi": 51,
+                "poc": 3640.82,
+                "vah": 3729.32,
+                "val": 3469.72,
+                "vwap": 3574.31,
+                "rsi": 50,
                 "fib": "38.2%",
                 "reason": "at 38.2% Fib 3625.3"
               },
@@ -854,12 +842,12 @@
                 "trend": -2,
                 "dist": 0,
                 "accu": 0,
-                "entry": 3609.85,
-                "sl": 3637.55,
+                "entry": 3615.72,
+                "sl": 3646.39,
                 "targets": [
-                  3572.92,
-                  3545.23,
-                  3517.53
+                  3574.82,
+                  3544.15,
+                  3513.48
                 ],
                 "etaDates": [
                   "2026-12-02",
@@ -867,13 +855,13 @@
                   "2026-12-03"
                 ],
                 "rr": 1.33,
-                "poc": 3622.02,
-                "vah": 3664.05,
-                "val": 3511.2,
-                "vwap": 3614.93,
-                "rsi": 49,
+                "poc": 3632.69,
+                "vah": 3674.72,
+                "val": 3521.87,
+                "vwap": 3626.64,
+                "rsi": 48,
                 "fib": "50%",
-                "reason": "markdown — trend down, no accumulation yet · at 50% Fib 3651.45"
+                "reason": "markdown — trend down, no accumulation yet · at 50% Fib 3655.05"
               },
               {
                 "tf": "2h",
@@ -883,16 +871,16 @@
                 "trend": 1,
                 "dist": 0,
                 "accu": 0,
-                "entry": 3609.85,
+                "entry": 3615.72,
                 "sl": null,
                 "targets": null,
                 "etaDates": null,
                 "rr": null,
-                "poc": 3614.22,
-                "vah": 3851.79,
-                "val": 3447.05,
-                "vwap": 3562.27,
-                "rsi": 53,
+                "poc": 3624.89,
+                "vah": 3844.86,
+                "val": 3457.72,
+                "vwap": 3573.02,
+                "rsi": 52,
                 "fib": "38.2%",
                 "reason": "rising EMA stack · at 38.2% Fib 3625.3"
               },
@@ -900,19 +888,19 @@
                 "tf": "3h",
                 "dir": "NEUTRAL",
                 "phase": "RANGE",
-                "score": -1,
-                "trend": -1,
+                "score": 0,
+                "trend": 0,
                 "dist": 0,
                 "accu": 0,
-                "entry": 3609.85,
+                "entry": 3615.72,
                 "sl": null,
                 "targets": null,
                 "etaDates": null,
                 "rr": null,
-                "poc": 3860.59,
-                "vah": 4115.75,
-                "val": 3623.02,
-                "vwap": 3562.16,
+                "poc": 3871.26,
+                "vah": 4126.42,
+                "val": 3633.69,
+                "vwap": 3573.49,
                 "rsi": 53,
                 "fib": "38.2%",
                 "reason": "at 38.2% Fib 3625.3"
@@ -925,15 +913,15 @@
                 "trend": -1,
                 "dist": 0,
                 "accu": 0,
-                "entry": 3609.85,
+                "entry": 3615.72,
                 "sl": null,
                 "targets": null,
                 "etaDates": null,
                 "rr": null,
-                "poc": 4024.66,
-                "vah": 4122.35,
-                "val": 3713.81,
-                "vwap": 3573.44,
+                "poc": 4035.33,
+                "vah": 4133.02,
+                "val": 3724.48,
+                "vwap": 3584.23,
                 "rsi": 51,
                 "fib": "38.2%",
                 "reason": "at 38.2% Fib 3642.72"
@@ -946,12 +934,12 @@
                 "trend": -4,
                 "dist": 0,
                 "accu": 0,
-                "entry": 3609.85,
-                "sl": 3773.04,
+                "entry": 3615.72,
+                "sl": 3779.39,
                 "targets": [
-                  3392.26,
-                  3229.06,
-                  3065.87
+                  3397.49,
+                  3233.82,
+                  3070.15
                 ],
                 "etaDates": [
                   "2026-12-04",
@@ -959,10 +947,10 @@
                   "2026-12-10"
                 ],
                 "rr": 1.33,
-                "poc": 4110.84,
-                "vah": 4539.94,
-                "val": 3942.94,
-                "vwap": 3921.48,
+                "poc": 4121.51,
+                "vah": 4550.61,
+                "val": 3953.61,
+                "vwap": 3913.46,
                 "rsi": 38,
                 "fib": "78.6%",
                 "reason": "markdown — trend down, no accumulation yet · falling EMA stack"
@@ -970,7 +958,7 @@
             ]
           },
           "directional": null,
-          "spot": 3609.85,
+          "spot": 3615.72,
           "aligned": "SHORT"
         }
       ]
@@ -993,11 +981,11 @@
           "lot": 65,
           "grade": "A",
           "optionPlay": "Buy 26150 PE / bear-put spread; support wall 25800",
-          "pcr": 0.61,
+          "pcr": 0.62,
           "support": 25800,
           "resistance": 26500,
-          "reason": "PCR 0.61 → Bearish lean (calls written above). Support 25800 / Resistance 26500 · ATM 26150 · exp 01DEC2026.",
-          "social": "📊 F&O — NIFTY (Index) SELL\nPCR 0.61 → Bearish lean (calls written above). Support 25800 / Resistance 26500 · ATM 26150 · exp 01DEC2026.\n👉 Buy 26150 PE / bear-put spread; support wall 25800\n📌 Educational only, not advice. Not SEBI-registered. #fno #nifty #options",
+          "reason": "PCR 0.62 → Bearish lean (calls written above). Support 25800 / Resistance 26500 · ATM 26150 · exp 01DEC2026.",
+          "social": "📊 F&O — NIFTY (Index) SELL\nPCR 0.62 → Bearish lean (calls written above). Support 25800 / Resistance 26500 · ATM 26150 · exp 01DEC2026.\n👉 Buy 26150 PE / bear-put spread; support wall 25800\n📌 Educational only, not advice. Not SEBI-registered. #fno #nifty #options",
           "rank": 100
         },
         {
@@ -1025,7 +1013,7 @@
           "kind": "Commodity",
           "direction": "RANGE",
           "dirTone": "flat",
-          "spot": 3609.59,
+          "spot": 3615.72,
           "lot": null,
           "grade": "B",
           "optionPlay": "Range — sell strangle",
@@ -2690,7 +2678,7 @@
                 "poc": 7195.06,
                 "vah": 7372.7,
                 "val": 7139.93,
-                "vwap": 7318.72,
+                "vwap": 7319.25,
                 "rsi": 56,
                 "fib": "38.2%",
                 "reason": "markup — trend up, no distribution yet · rising EMA stack · at 38.2% Fib 7311.11"
@@ -2711,7 +2699,7 @@
                 "poc": 7347.54,
                 "vah": 7372.7,
                 "val": 7181.47,
-                "vwap": 7212.75,
+                "vwap": 7213.94,
                 "rsi": 65,
                 "fib": "38.2%",
                 "reason": "⚠️ DISTRIBUTION — smart money selling into the rally · buy-side liquidity swept + rejection wick → smart money DISTRIBUTING · rising EMA stack"
@@ -2740,7 +2728,7 @@
                 "poc": 7371.99,
                 "vah": 7611.46,
                 "val": 7174.18,
-                "vwap": 7222.35,
+                "vwap": 7223.2,
                 "rsi": 62,
                 "fib": "38.2%",
                 "reason": "markup — trend up, no distribution yet · rising EMA stack"
@@ -2761,7 +2749,7 @@
                 "poc": 7737.11,
                 "vah": 7770.4,
                 "val": 7393.11,
-                "vwap": 7207.1,
+                "vwap": 7207.64,
                 "rsi": 60,
                 "fib": "38.2%",
                 "reason": ""
@@ -2781,8 +2769,8 @@
                 "rr": null,
                 "poc": 7739.51,
                 "vah": 7821.67,
-                "val": 7469.54,
-                "vwap": 7235.48,
+                "val": 7446.07,
+                "vwap": 7235.85,
                 "rsi": 57,
                 "fib": "38.2%",
                 "reason": ""
@@ -2811,7 +2799,7 @@
                 "poc": 7725.59,
                 "vah": 7758.43,
                 "val": 7342.44,
-                "vwap": 7171.13,
+                "vwap": 7172.34,
                 "rsi": 62,
                 "fib": "38.2%",
                 "reason": "markup — trend up, no distribution yet · rising EMA stack"
@@ -2832,7 +2820,7 @@
                 "poc": 7712.26,
                 "vah": 7844.52,
                 "val": 7555.96,
-                "vwap": 7269.97,
+                "vwap": 7270.15,
                 "rsi": 56,
                 "fib": "38.2%",
                 "reason": "at 38.2% Fib 7351.23"
@@ -2853,7 +2841,7 @@
                 "poc": 7712.26,
                 "vah": 7820.47,
                 "val": 7580.01,
-                "vwap": 7366.36,
+                "vwap": 7366.27,
                 "rsi": 52,
                 "fib": "50%",
                 "reason": "at 50% Fib 7296.51"
@@ -2874,7 +2862,7 @@
                 "poc": 7712.26,
                 "vah": 7844.52,
                 "val": 7580.01,
-                "vwap": 7437.52,
+                "vwap": 7437.27,
                 "rsi": 50,
                 "fib": "50%",
                 "reason": "at 50% Fib 7320.55"
@@ -2958,7 +2946,7 @@
                 "poc": 26764.2,
                 "vah": 27190.92,
                 "val": 25996.1,
-                "vwap": 26845.23,
+                "vwap": 26842.21,
                 "rsi": 59,
                 "fib": "38.2%",
                 "reason": "markup — trend up, no distribution yet · rising EMA stack"
@@ -2979,7 +2967,7 @@
                 "poc": 27052.63,
                 "vah": 27190.92,
                 "val": 26139.93,
-                "vwap": 26257.54,
+                "vwap": 26252.3,
                 "rsi": 67,
                 "fib": "38.2%",
                 "reason": "⚠️ DISTRIBUTION — smart money selling into the rally · buy-side liquidity swept + rejection wick → smart money DISTRIBUTING · rising EMA stack"
@@ -3008,7 +2996,7 @@
                 "poc": 27019.09,
                 "vah": 28438.08,
                 "val": 26480.85,
-                "vwap": 26382.43,
+                "vwap": 26379.3,
                 "rsi": 64,
                 "fib": "38.2%",
                 "reason": "⚠️ DISTRIBUTION — smart money selling into the rally · buy-side liquidity swept + rejection wick → smart money DISTRIBUTING · rising EMA stack"
@@ -3037,7 +3025,7 @@
                 "poc": 27006.17,
                 "vah": 29477.48,
                 "val": 26562.6,
-                "vwap": 26414.31,
+                "vwap": 26412.81,
                 "rsi": 60,
                 "fib": "38.2%",
                 "reason": "markup — trend up, no distribution yet"
@@ -3058,7 +3046,7 @@
                 "poc": 29684.54,
                 "vah": 30075.48,
                 "val": 26791.58,
-                "vwap": 26500.52,
+                "vwap": 26499.4,
                 "rsi": 57,
                 "fib": "38.2%",
                 "reason": ""
@@ -3087,7 +3075,7 @@
                 "poc": 27073.25,
                 "vah": 28614.81,
                 "val": 26518.29,
-                "vwap": 26202.31,
+                "vwap": 26165.56,
                 "rsi": 63,
                 "fib": "38.2%",
                 "reason": "markup — trend up, no distribution yet · rising EMA stack"
@@ -3108,7 +3096,7 @@
                 "poc": 27090.44,
                 "vah": 30393.78,
                 "val": 26365.31,
-                "vwap": 26758.37,
+                "vwap": 26752.8,
                 "rsi": 56,
                 "fib": "38.2%",
                 "reason": "at 38.2% Fib 27117.68"
@@ -3129,7 +3117,7 @@
                 "poc": 29346.38,
                 "vah": 30071.51,
                 "val": 26365.31,
-                "vwap": 26993.85,
+                "vwap": 26996.83,
                 "rsi": 52,
                 "fib": "38.2%",
                 "reason": "at 38.2% Fib 27188.28"
@@ -3150,7 +3138,7 @@
                 "poc": 29507.52,
                 "vah": 31038.34,
                 "val": 28137.84,
-                "vwap": 27365.45,
+                "vwap": 27372.54,
                 "rsi": 50,
                 "fib": "61.8%",
                 "reason": ""
@@ -3213,8 +3201,8 @@
                 "tf": "15m",
                 "dir": "NEUTRAL",
                 "phase": "RANGE",
-                "score": 1,
-                "trend": 1,
+                "score": -1,
+                "trend": -1,
                 "dist": 0,
                 "accu": 0,
                 "entry": 50823.73,
@@ -3225,7 +3213,7 @@
                 "poc": 49728.16,
                 "vah": 50458.32,
                 "val": 48613.72,
-                "vwap": 50817.36,
+                "vwap": 50824.04,
                 "rsi": 50,
                 "fib": "38.2%",
                 "reason": "at 38.2% Fib 50816.94"
@@ -3254,7 +3242,7 @@
                 "poc": 49750.52,
                 "vah": 50533.32,
                 "val": 49075.7,
-                "vwap": 50161.92,
+                "vwap": 50173.28,
                 "rsi": 61,
                 "fib": "38.2%",
                 "reason": "markup — trend up, no distribution yet · rising EMA stack"
@@ -3283,7 +3271,7 @@
                 "poc": 52348.26,
                 "vah": 52989.97,
                 "val": 49995.3,
-                "vwap": 50019.84,
+                "vwap": 50029.7,
                 "rsi": 60,
                 "fib": "38.2%",
                 "reason": "markup — trend up, no distribution yet · rising EMA stack"
@@ -3304,7 +3292,7 @@
                 "poc": 52348.26,
                 "vah": 53132.58,
                 "val": 50708.32,
-                "vwap": 49767.53,
+                "vwap": 49774.22,
                 "rsi": 62,
                 "fib": "38.2%",
                 "reason": ""
@@ -3325,7 +3313,7 @@
                 "poc": 52348.26,
                 "vah": 52989.97,
                 "val": 50850.92,
-                "vwap": 49966.86,
+                "vwap": 49971.86,
                 "rsi": 58,
                 "fib": "38.2%",
                 "reason": ""
@@ -3354,7 +3342,7 @@
                 "poc": 52490.86,
                 "vah": 52847.37,
                 "val": 50137.91,
-                "vwap": 49694.72,
+                "vwap": 49706.85,
                 "rsi": 62,
                 "fib": "38.2%",
                 "reason": "markup — trend up, no distribution yet · rising EMA stack"
@@ -3375,7 +3363,7 @@
                 "poc": 52348.26,
                 "vah": 52847.37,
                 "val": 50993.53,
-                "vwap": 50349.74,
+                "vwap": 50352.46,
                 "rsi": 57,
                 "fib": "38.2%",
                 "reason": "at 38.2% Fib 50913.11"
@@ -3396,7 +3384,7 @@
                 "poc": 52291.69,
                 "vah": 53092.05,
                 "val": 50909.25,
-                "vwap": 50991.13,
+                "vwap": 50990.67,
                 "rsi": 53,
                 "fib": "50%",
                 "reason": "at 50% Fib 50850.92"
@@ -3417,7 +3405,7 @@
                 "poc": 52299.1,
                 "vah": 53563.87,
                 "val": 51034.32,
-                "vwap": 51215,
+                "vwap": 51213.99,
                 "rsi": 51,
                 "fib": "50%",
                 "reason": "at 50% Fib 50850.92"
@@ -3475,7 +3463,7 @@
             "spot": 26150.55,
             "atm": 26150,
             "expiry": "01DEC2026",
-            "pcr": 0.61,
+            "pcr": 0.62,
             "regime": "NEG GAMMA",
             "bias": "SHORT BIAS",
             "gammaFlip": 26250,
@@ -3486,81 +3474,81 @@
             "strikes": [
               {
                 "k": 25850,
-                "net": -7746505,
+                "net": -7505355,
                 "role": "SUP",
-                "strength": 63
+                "strength": 60
               },
               {
                 "k": 25900,
-                "net": -5296720,
+                "net": -4857125,
                 "role": "SUP",
-                "strength": 43
+                "strength": 39
               },
               {
                 "k": 25950,
-                "net": -2063750,
+                "net": -2226640,
                 "role": "SUP",
-                "strength": 17
+                "strength": 18
               },
               {
                 "k": 26000,
-                "net": 3644420,
+                "net": 2705690,
                 "role": "RES",
-                "strength": 29
+                "strength": 22
               },
               {
                 "k": 26050,
-                "net": 2030795,
+                "net": 2060045,
                 "role": "RES",
-                "strength": 16
+                "strength": 17
               },
               {
                 "k": 26100,
-                "net": 5801445,
+                "net": 5102500,
                 "role": "RES",
-                "strength": 47
+                "strength": 41
               },
               {
                 "k": 26150,
-                "net": 4022460,
+                "net": 4003610,
                 "role": "RES",
                 "strength": 32
               },
               {
                 "k": 26200,
-                "net": 8919105,
+                "net": 8598850,
                 "role": "RES",
-                "strength": 72
+                "strength": 69
               },
               {
                 "k": 26250,
-                "net": 3564145,
+                "net": 3524885,
                 "role": "RES",
-                "strength": 29
+                "strength": 28
               },
               {
                 "k": 26300,
-                "net": 7232160,
+                "net": 7232745,
                 "role": "RES",
                 "strength": 58
               },
               {
                 "k": 26350,
-                "net": 3834025,
+                "net": 3813810,
                 "role": "RES",
                 "strength": 31
               },
               {
                 "k": 26400,
-                "net": 6533215,
+                "net": 6424210,
                 "role": "RES",
-                "strength": 53
+                "strength": 52
               },
               {
                 "k": 26450,
-                "net": 4235465,
+                "net": 4083495,
                 "role": "RES",
-                "strength": 34
+                "strength": 33
               }
             ],
             "note": "Below gamma flip → dealers AMPLIFY moves (trend/volatile). Break of a wall accelerates; expect follow-through."
@@ -3587,43 +3575,43 @@
             "strikes": [
               {
                 "k": 64500,
-                "net": 126660,
+                "net": 127140,
                 "role": "RES",
-                "strength": 61
+                "strength": 62
               },
               {
                 "k": 64600,
-                "net": 27780,
+                "net": 26790,
                 "role": "RES",
                 "strength": 13
               },
               {
                 "k": 64700,
-                "net": 31320,
+                "net": 31560,
                 "role": "RES",
                 "strength": 15
               },
               {
                 "k": 64800,
-                "net": 14070,
+                "net": 13380,
                 "role": "RES",
-                "strength": 7
+                "strength": 6
               },
               {
                 "k": 64900,
-                "net": 24540,
+                "net": 24870,
                 "role": "RES",
                 "strength": 12
               },
               {
                 "k": 65000,
-                "net": 208620,
+                "net": 206400,
                 "role": "RES",
                 "strength": 100
               },
               {
                 "k": 65100,
-                "net": 21030,
+                "net": 21180,
                 "role": "RES",
                 "strength": 10
               }

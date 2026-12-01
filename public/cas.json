@@ -7,7 +7,7 @@
       "putWall": 25800,
       "gammaFlip": 26250,
       "regime": "NEG GAMMA",
-      "pcr": 0.61,
+      "pcr": 0.62,
       "atm": 26150,
       "expiry": "01DEC2026",
       "dExp": 0,
@@ -19,16 +19,10 @@
       "band": 131,
       "magnitude": "normal",
       "direction": "DOWN",
-      "confidence": 65,
+      "confidence": 59,
       "pinStrength": 100,
-      "gammaMag": 33,
-      "flow": {
-        "callChg": 58395935,
-        "putChg": 26901745,
-        "bias": -0.476,
-        "label": "call writing (cap ↑) + put writing (floor ↑)",
-        "dir": "down"
-      },
+      "gammaMag": 32,
+      "flow": null,
       "drivers": [
         {
           "dir": "down",
@@ -37,60 +31,54 @@
         },
         {
           "dir": "down",
-          "w": 1,
-          "text": "Intraday OI flow: call writing (cap ↑) + put writing (floor ↑) (ΔCE +58395935 · ΔPE +26901745)"
-        },
-        {
-          "dir": "down",
-          "w": 0.33,
-          "text": "NEG GAMMA (flip 26250) · dealer pressure 33/100 — AMPLIFIES the close"
+          "w": 0.32,
+          "text": "NEG GAMMA (flip 26250) · dealer pressure 32/100 — AMPLIFIES the close"
         }
       ],
-      "mechanics": "Spot 26150.55 is BELOW the gamma-flip 26250 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call writing (cap ↑) + put writing (floor ↑); net tilt bearish → likely DOWN, magnitude normal. (We call direction + size here, not an exact number.)",
+      "mechanics": "Spot 26150.55 is BELOW the gamma-flip 26250 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: n/a; net tilt bearish → likely DOWN, magnitude normal. (We call direction + size here, not an exact number.)",
       "why": [
-        "Spot 26150.55 is BELOW the gamma-flip 26250 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call writing (cap ↑) + put writing (floor ↑); net tilt bearish → likely DOWN, magnitude normal. (We call direction + size here, not an exact number.)",
+        "Spot 26150.55 is BELOW the gamma-flip 26250 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: n/a; net tilt bearish → likely DOWN, magnitude normal. (We call direction + size here, not an exact number.)",
         "▼ Max-pain pin 25950 (-0.77% vs spot) · pin strength 100/100",
-        "▼ Intraday OI flow: call writing (cap ↑) + put writing (floor ↑) (ΔCE +58395935 · ΔPE +26901745)",
-        "▼ NEG GAMMA (flip 26250) · dealer pressure 33/100 — AMPLIFIES the close"
+        "▼ NEG GAMMA (flip 26250) · dealer pressure 32/100 — AMPLIFIES the close"
       ],
       "magnets": [
         {
           "k": 25800,
-          "ce": 5042180,
-          "pe": 15686645
+          "ce": 4853030,
+          "pe": 15459405
         },
         {
           "k": 26000,
-          "ce": 11545300,
-          "pe": 7900880
+          "ce": 10365160,
+          "pe": 7659470
         },
         {
           "k": 25900,
-          "ce": 5162690,
-          "pe": 10459410
+          "ce": 5074550,
+          "pe": 9931675
         },
         {
           "k": 26500,
-          "ce": 12617345,
-          "pe": 223665
+          "ce": 12649325,
+          "pe": 219765
         },
         {
           "k": 25850,
-          "ce": 2469870,
-          "pe": 10216375
+          "ce": 2352350,
+          "pe": 9857705
         },
         {
           "k": 25950,
-          "ce": 5066230,
-          "pe": 7129980
+          "ce": 4766255,
+          "pe": 6992895
         }
       ],
-      "tilt": -1.8,
+      "tilt": -1,
       "window": "15:15–15:30 IST",
       "lean": "VOLATILE",
       "bias": "down",
       "predictedClose": 25994,
-      "footprintScore": -1.8,
+      "footprintScore": -1,
       "target": 25994,
       "dirWord": "BEARISH",
       "instBias": null
@@ -114,26 +102,15 @@
       "band": 324,
       "magnitude": "normal",
       "direction": "UP",
-      "confidence": 52,
-      "pinStrength": 28,
+      "confidence": 58,
+      "pinStrength": 27,
       "gammaMag": 15,
-      "flow": {
-        "callChg": 45990,
-        "putChg": -401040,
-        "bias": -0.107,
-        "label": "put covering (support ↓)",
-        "dir": "down"
-      },
+      "flow": null,
       "drivers": [
-        {
-          "dir": "down",
-          "w": 1,
-          "text": "Intraday OI flow: put covering (support ↓) (ΔCE +45990 · ΔPE -401040)"
-        },
         {
           "dir": "up",
           "w": 0.82,
-          "text": "Max-pain pin 65000 (+0.33% vs spot) · pin strength 28/100"
+          "text": "Max-pain pin 65000 (+0.33% vs spot) · pin strength 27/100"
         },
         {
           "dir": "down",
@@ -141,51 +118,50 @@
           "text": "NEG GAMMA (flip 64800) · dealer pressure 15/100 — AMPLIFIES the close"
         }
       ],
-      "mechanics": "Spot 64787.15 is BELOW the gamma-flip 64800 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: put covering (support ↓); net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
+      "mechanics": "Spot 64787.15 is BELOW the gamma-flip 64800 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: n/a; net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
       "why": [
-        "Spot 64787.15 is BELOW the gamma-flip 64800 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: put covering (support ↓); net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
-        "▼ Intraday OI flow: put covering (support ↓) (ΔCE +45990 · ΔPE -401040)",
-        "▲ Max-pain pin 65000 (+0.33% vs spot) · pin strength 28/100",
+        "Spot 64787.15 is BELOW the gamma-flip 64800 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: n/a; net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
+        "▲ Max-pain pin 65000 (+0.33% vs spot) · pin strength 27/100",
         "▼ NEG GAMMA (flip 64800) · dealer pressure 15/100 — AMPLIFIES the close"
       ],
       "magnets": [
         {
           "k": 65000,
-          "ce": 1132800,
-          "pe": 924180
+          "ce": 1131150,
+          "pe": 924750
         },
         {
           "k": 64500,
-          "ce": 241950,
-          "pe": 115290
+          "ce": 242280,
+          "pe": 115140
         },
         {
           "k": 64200,
-          "ce": 175410,
-          "pe": 130920
+          "ce": 175350,
+          "pe": 132120
         },
         {
           "k": 65500,
-          "ce": 163410,
+          "ce": 162450,
           "pe": 27660
         },
         {
           "k": 64100,
-          "ce": 109980,
-          "pe": 64320
+          "ce": 108480,
+          "pe": 64170
         },
         {
           "k": 64300,
-          "ce": 108720,
-          "pe": 43680
+          "ce": 108600,
+          "pe": 43560
         }
       ],
-      "tilt": 0.02,
+      "tilt": 0.82,
       "window": "15:15–15:30 IST",
       "lean": "VOLATILE",
       "bias": "up",
       "predictedClose": 65176,
-      "footprintScore": 0,
+      "footprintScore": 0.8,
       "target": 65176,
       "dirWord": "BULLISH",
       "instBias": null
@@ -614,6 +590,10 @@
       {
         "date": "2026-11-27",
         "close": 25607.2
+      },
+      {
+        "date": "2026-11-30",
+        "close": 26150.55
       }
     ],
     "BANKNIFTY": [
@@ -936,6 +916,10 @@
       {
         "date": "2026-11-27",
         "close": 63040.9
+      },
+      {
+        "date": "2026-11-30",
+        "close": 64787.15
       }
     ],
     "SENSEX": [
@@ -1258,6 +1242,10 @@
       {
         "date": "2026-11-27",
         "close": 83339.26
+      },
+      {
+        "date": "2026-11-30",
+        "close": 85021.02
       }
     ]
   },
@@ -1635,7 +1623,7 @@
         "high": 26125,
         "band": 131,
         "bandPct": 0.5,
-        "conf": 65,
+        "conf": 59,
         "kind": "live footprint"
       },
       "BANKNIFTY": {
@@ -1644,14 +1632,14 @@
         "high": 65500,
         "band": 324,
         "bandPct": 0.5,
-        "conf": 52,
+        "conf": 58,
         "kind": "live footprint"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 82672,
-        "high": 84006,
-        "band": 667,
+        "exp": 85021,
+        "low": 84341,
+        "high": 85701,
+        "band": 680,
         "bandPct": 0.8,
         "conf": 47,
         "kind": "uncertainty cone"
@@ -1680,10 +1668,10 @@
         "kind": "expiry pin"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 82396,
-        "high": 84282,
-        "band": 943,
+        "exp": 85021,
+        "low": 84059,
+        "high": 85983,
+        "band": 962,
         "bandPct": 1.1,
         "conf": 47,
         "kind": "uncertainty cone"
@@ -1712,10 +1700,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 82184,
-        "high": 84494,
-        "band": 1155,
+        "exp": 85021,
+        "low": 83843,
+        "high": 86199,
+        "band": 1178,
         "bandPct": 1.4,
         "conf": 46,
         "kind": "uncertainty cone"
@@ -1744,10 +1732,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 82006,
-        "high": 84672,
-        "band": 1333,
+        "exp": 85021,
+        "low": 83661,
+        "high": 86381,
+        "band": 1360,
         "bandPct": 1.6,
         "conf": 46,
         "kind": "uncertainty cone"
@@ -1776,10 +1764,10 @@
         "kind": "expiry pin"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 81848,
-        "high": 84830,
-        "band": 1491,
+        "exp": 85021,
+        "low": 83500,
+        "high": 86542,
+        "band": 1521,
         "bandPct": 1.8,
         "conf": 45,
         "kind": "uncertainty cone"
@@ -1808,10 +1796,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 81706,
-        "high": 84972,
-        "band": 1633,
+        "exp": 85021,
+        "low": 83355,
+        "high": 86687,
+        "band": 1666,
         "bandPct": 2,
         "conf": 44,
         "kind": "uncertainty cone"
@@ -1840,10 +1828,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 81575,
-        "high": 85103,
-        "band": 1764,
+        "exp": 85021,
+        "low": 83221,
+        "high": 86821,
+        "band": 1800,
         "bandPct": 2.1,
         "conf": 44,
         "kind": "uncertainty cone"
@@ -1872,10 +1860,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 81453,
-        "high": 85225,
-        "band": 1886,
+        "exp": 85021,
+        "low": 83097,
+        "high": 86945,
+        "band": 1924,
         "bandPct": 2.3,
         "conf": 43,
         "kind": "uncertainty cone"
@@ -1904,10 +1892,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 81339,
-        "high": 85339,
-        "band": 2000,
+        "exp": 85021,
+        "low": 82980,
+        "high": 87062,
+        "band": 2041,
         "bandPct": 2.4,
         "conf": 43,
         "kind": "uncertainty cone"
@@ -1936,10 +1924,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 81231,
-        "high": 85447,
-        "band": 2108,
+        "exp": 85021,
+        "low": 82870,
+        "high": 87172,
+        "band": 2151,
         "bandPct": 2.5,
         "conf": 42,
         "kind": "uncertainty cone"
@@ -1968,10 +1956,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 81128,
-        "high": 85550,
-        "band": 2211,
+        "exp": 85021,
+        "low": 82765,
+        "high": 87277,
+        "band": 2256,
         "bandPct": 2.7,
         "conf": 41,
         "kind": "uncertainty cone"
@@ -2000,10 +1988,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 81029,
-        "high": 85649,
-        "band": 2310,
+        "exp": 85021,
+        "low": 82665,
+        "high": 87377,
+        "band": 2356,
         "bandPct": 2.8,
         "conf": 41,
         "kind": "uncertainty cone"
@@ -2032,10 +2020,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 80935,
-        "high": 85743,
-        "band": 2404,
+        "exp": 85021,
+        "low": 82569,
+        "high": 87473,
+        "band": 2452,
         "bandPct": 2.9,
         "conf": 40,
         "kind": "uncertainty cone"
@@ -2064,10 +2052,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 80844,
-        "high": 85834,
-        "band": 2495,
+        "exp": 85021,
+        "low": 82476,
+        "high": 87566,
+        "band": 2545,
         "bandPct": 3,
         "conf": 40,
         "kind": "uncertainty cone"
@@ -2096,10 +2084,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 80757,
-        "high": 85921,
-        "band": 2582,
+        "exp": 85021,
+        "low": 82387,
+        "high": 87655,
+        "band": 2634,
         "bandPct": 3.1,
         "conf": 39,
         "kind": "uncertainty cone"
@@ -2128,10 +2116,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 80672,
-        "high": 86006,
-        "band": 2667,
+        "exp": 85021,
+        "low": 82300,
+        "high": 87742,
+        "band": 2721,
         "bandPct": 3.2,
         "conf": 38,
         "kind": "uncertainty cone"
@@ -2160,10 +2148,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 80590,
-        "high": 86088,
-        "band": 2749,
+        "exp": 85021,
+        "low": 82217,
+        "high": 87825,
+        "band": 2804,
         "bandPct": 3.3,
         "conf": 38,
         "kind": "uncertainty cone"
@@ -2192,10 +2180,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 80510,
-        "high": 86168,
-        "band": 2829,
+        "exp": 85021,
+        "low": 82135,
+        "high": 87907,
+        "band": 2886,
         "bandPct": 3.4,
         "conf": 37,
         "kind": "uncertainty cone"
@@ -2224,10 +2212,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 80433,
-        "high": 86245,
-        "band": 2906,
+        "exp": 85021,
+        "low": 82056,
+        "high": 87986,
+        "band": 2965,
         "bandPct": 3.5,
         "conf": 37,
         "kind": "uncertainty cone"
@@ -2256,10 +2244,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 80357,
-        "high": 86321,
-        "band": 2982,
+        "exp": 85021,
+        "low": 81979,
+        "high": 88063,
+        "band": 3042,
         "bandPct": 3.6,
         "conf": 36,
         "kind": "uncertainty cone"
@@ -2288,10 +2276,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 80284,
-        "high": 86394,
-        "band": 3055,
+        "exp": 85021,
+        "low": 81904,
+        "high": 88138,
+        "band": 3117,
         "bandPct": 3.7,
         "conf": 35,
         "kind": "uncertainty cone"
@@ -2320,10 +2308,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83339,
-        "low": 80212,
-        "high": 86466,
-        "band": 3127,
+        "exp": 85021,
+        "low": 81831,
+        "high": 88211,
+        "band": 3190,
         "bandPct": 3.8,
         "conf": 35,
         "kind": "uncertainty cone"
@@ -2675,7 +2663,7 @@
   "histHitRate": 40,
   "hitRate": 83,
   "resolved": 6,
-  "updatedAt": "2026-12-01T01:22:04.320Z",
+  "updatedAt": "2026-12-01T02:57:25.277Z",
   "dirHitRate": 25,
   "dirResolved": 4,
   "regimeAcc": {
