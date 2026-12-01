@@ -10,7 +10,7 @@
       "pcr": 0.61,
       "atm": 26150,
       "expiry": "01DEC2026",
-      "dExp": 1,
+      "dExp": 0,
       "isExpiry": false,
       "distPct": -0.77,
       "casRegime": "VOLATILE",
@@ -20,12 +20,12 @@
       "magnitude": "normal",
       "direction": "DOWN",
       "confidence": 65,
-      "pinStrength": 84,
+      "pinStrength": 100,
       "gammaMag": 33,
       "flow": {
-        "callChg": 46035080,
-        "putChg": 28304900,
-        "bias": -0.431,
+        "callChg": 58395935,
+        "putChg": 26901745,
+        "bias": -0.476,
         "label": "call writing (cap ↑) + put writing (floor ↑)",
         "dir": "down"
       },
@@ -33,12 +33,12 @@
         {
           "dir": "down",
           "w": 1,
-          "text": "Max-pain pin 25950 (-0.77% vs spot) · pin strength 84/100"
+          "text": "Max-pain pin 25950 (-0.77% vs spot) · pin strength 100/100"
         },
         {
           "dir": "down",
           "w": 1,
-          "text": "Intraday OI flow: call writing (cap ↑) + put writing (floor ↑) (ΔCE +46035080 · ΔPE +28304900)"
+          "text": "Intraday OI flow: call writing (cap ↑) + put writing (floor ↑) (ΔCE +58395935 · ΔPE +26901745)"
         },
         {
           "dir": "down",
@@ -49,8 +49,8 @@
       "mechanics": "Spot 26150.55 is BELOW the gamma-flip 26250 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call writing (cap ↑) + put writing (floor ↑); net tilt bearish → likely DOWN, magnitude normal. (We call direction + size here, not an exact number.)",
       "why": [
         "Spot 26150.55 is BELOW the gamma-flip 26250 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call writing (cap ↑) + put writing (floor ↑); net tilt bearish → likely DOWN, magnitude normal. (We call direction + size here, not an exact number.)",
-        "▼ Max-pain pin 25950 (-0.77% vs spot) · pin strength 84/100",
-        "▼ Intraday OI flow: call writing (cap ↑) + put writing (floor ↑) (ΔCE +46035080 · ΔPE +28304900)",
+        "▼ Max-pain pin 25950 (-0.77% vs spot) · pin strength 100/100",
+        "▼ Intraday OI flow: call writing (cap ↑) + put writing (floor ↑) (ΔCE +58395935 · ΔPE +26901745)",
         "▼ NEG GAMMA (flip 26250) · dealer pressure 33/100 — AMPLIFIES the close"
       ],
       "magnets": [
@@ -105,7 +105,7 @@
       "pcr": 0.65,
       "atm": 64800,
       "expiry": "29DEC2026",
-      "dExp": 29,
+      "dExp": 28,
       "isExpiry": false,
       "distPct": 0.33,
       "casRegime": "VOLATILE",
@@ -118,13 +118,18 @@
       "pinStrength": 28,
       "gammaMag": 15,
       "flow": {
-        "callChg": 438540,
-        "putChg": 369810,
-        "bias": -0.027,
-        "label": "call writing (cap ↑) + put writing (floor ↑)",
+        "callChg": 45990,
+        "putChg": -401040,
+        "bias": -0.107,
+        "label": "put covering (support ↓)",
         "dir": "down"
       },
       "drivers": [
+        {
+          "dir": "down",
+          "w": 1,
+          "text": "Intraday OI flow: put covering (support ↓) (ΔCE +45990 · ΔPE -401040)"
+        },
         {
           "dir": "up",
           "w": 0.82,
@@ -132,20 +137,15 @@
         },
         {
           "dir": "down",
-          "w": 0.54,
-          "text": "Intraday OI flow: call writing (cap ↑) + put writing (floor ↑) (ΔCE +438540 · ΔPE +369810)"
-        },
-        {
-          "dir": "down",
           "w": 0.15,
           "text": "NEG GAMMA (flip 64800) · dealer pressure 15/100 — AMPLIFIES the close"
         }
       ],
-      "mechanics": "Spot 64787.15 is BELOW the gamma-flip 64800 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call writing (cap ↑) + put writing (floor ↑); net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
+      "mechanics": "Spot 64787.15 is BELOW the gamma-flip 64800 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: put covering (support ↓); net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
       "why": [
-        "Spot 64787.15 is BELOW the gamma-flip 64800 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call writing (cap ↑) + put writing (floor ↑); net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
+        "Spot 64787.15 is BELOW the gamma-flip 64800 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: put covering (support ↓); net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
+        "▼ Intraday OI flow: put covering (support ↓) (ΔCE +45990 · ΔPE -401040)",
         "▲ Max-pain pin 65000 (+0.33% vs spot) · pin strength 28/100",
-        "▼ Intraday OI flow: call writing (cap ↑) + put writing (floor ↑) (ΔCE +438540 · ΔPE +369810)",
         "▼ NEG GAMMA (flip 64800) · dealer pressure 15/100 — AMPLIFIES the close"
       ],
       "magnets": [
@@ -614,10 +614,6 @@
       {
         "date": "2026-11-27",
         "close": 25607.2
-      },
-      {
-        "date": "2026-11-30",
-        "close": 26150.55
       }
     ],
     "BANKNIFTY": [
@@ -940,10 +936,6 @@
       {
         "date": "2026-11-27",
         "close": 63040.9
-      },
-      {
-        "date": "2026-11-30",
-        "close": 64787.15
       }
     ],
     "SENSEX": [
@@ -1266,10 +1258,6 @@
       {
         "date": "2026-11-27",
         "close": 83339.26
-      },
-      {
-        "date": "2026-11-30",
-        "close": 85021.02
       }
     ]
   },
@@ -1638,9 +1626,9 @@
   ],
   "forecast": [
     {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "dayN": 1,
-      "isExpiry": true,
+      "isExpiry": false,
       "NIFTY": {
         "exp": 25994,
         "low": 25863,
@@ -1660,50 +1648,18 @@
         "kind": "live footprint"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 84341,
-        "high": 85701,
-        "band": 680,
+        "exp": 83339,
+        "low": 82672,
+        "high": 84006,
+        "band": 667,
         "bandPct": 0.8,
         "conf": 47,
         "kind": "uncertainty cone"
       }
     },
     {
-      "date": "2026-12-02",
-      "dayN": 2,
-      "isExpiry": false,
-      "NIFTY": {
-        "exp": 26151,
-        "low": 25855,
-        "high": 26447,
-        "band": 296,
-        "bandPct": 1.1,
-        "conf": 47,
-        "kind": "uncertainty cone"
-      },
-      "BANKNIFTY": {
-        "exp": 64787,
-        "low": 63871,
-        "high": 65703,
-        "band": 916,
-        "bandPct": 1.4,
-        "conf": 47,
-        "kind": "uncertainty cone"
-      },
-      "SENSEX": {
-        "exp": 85021,
-        "low": 84059,
-        "high": 85983,
-        "band": 962,
-        "bandPct": 1.1,
-        "conf": 47,
-        "kind": "uncertainty cone"
-      }
-    },
-    {
       "date": "2026-12-03",
-      "dayN": 3,
+      "dayN": 2,
       "isExpiry": true,
       "NIFTY": {
         "exp": 25950,
@@ -1724,17 +1680,49 @@
         "kind": "expiry pin"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 83843,
-        "high": 86199,
-        "band": 1178,
+        "exp": 83339,
+        "low": 82396,
+        "high": 84282,
+        "band": 943,
+        "bandPct": 1.1,
+        "conf": 47,
+        "kind": "uncertainty cone"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "dayN": 3,
+      "isExpiry": false,
+      "NIFTY": {
+        "exp": 26151,
+        "low": 25789,
+        "high": 26513,
+        "band": 362,
+        "bandPct": 1.4,
+        "conf": 46,
+        "kind": "uncertainty cone"
+      },
+      "BANKNIFTY": {
+        "exp": 64787,
+        "low": 63665,
+        "high": 65909,
+        "band": 1122,
+        "bandPct": 1.7,
+        "conf": 46,
+        "kind": "uncertainty cone"
+      },
+      "SENSEX": {
+        "exp": 83339,
+        "low": 82184,
+        "high": 84494,
+        "band": 1155,
         "bandPct": 1.4,
         "conf": 46,
         "kind": "uncertainty cone"
       }
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "dayN": 4,
       "isExpiry": false,
       "NIFTY": {
@@ -1756,51 +1744,51 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 83661,
-        "high": 86381,
-        "band": 1360,
+        "exp": 83339,
+        "low": 82006,
+        "high": 84672,
+        "band": 1333,
         "bandPct": 1.6,
         "conf": 46,
         "kind": "uncertainty cone"
       }
     },
     {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "dayN": 5,
-      "isExpiry": false,
+      "isExpiry": true,
       "NIFTY": {
-        "exp": 26151,
-        "low": 25683,
-        "high": 26619,
-        "band": 468,
-        "bandPct": 1.8,
-        "conf": 45,
-        "kind": "uncertainty cone"
+        "exp": 25950,
+        "low": 25793,
+        "high": 26107,
+        "band": 157,
+        "bandPct": 0.6,
+        "conf": 52,
+        "kind": "expiry pin"
       },
       "BANKNIFTY": {
-        "exp": 64787,
-        "low": 63338,
-        "high": 66236,
-        "band": 1449,
-        "bandPct": 2.2,
-        "conf": 45,
-        "kind": "uncertainty cone"
+        "exp": 65000,
+        "low": 64611,
+        "high": 65389,
+        "band": 389,
+        "bandPct": 0.6,
+        "conf": 52,
+        "kind": "expiry pin"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 83500,
-        "high": 86542,
-        "band": 1521,
+        "exp": 83339,
+        "low": 81848,
+        "high": 84830,
+        "band": 1491,
         "bandPct": 1.8,
         "conf": 45,
         "kind": "uncertainty cone"
       }
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "dayN": 6,
-      "isExpiry": true,
+      "isExpiry": false,
       "NIFTY": {
         "exp": 26151,
         "low": 25639,
@@ -1820,19 +1808,19 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 83355,
-        "high": 86687,
-        "band": 1666,
+        "exp": 83339,
+        "low": 81706,
+        "high": 84972,
+        "band": 1633,
         "bandPct": 2,
         "conf": 44,
         "kind": "uncertainty cone"
       }
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "dayN": 7,
-      "isExpiry": false,
+      "isExpiry": true,
       "NIFTY": {
         "exp": 26151,
         "low": 25597,
@@ -1852,19 +1840,19 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 83221,
-        "high": 86821,
-        "band": 1800,
+        "exp": 83339,
+        "low": 81575,
+        "high": 85103,
+        "band": 1764,
         "bandPct": 2.1,
         "conf": 44,
         "kind": "uncertainty cone"
       }
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "dayN": 8,
-      "isExpiry": true,
+      "isExpiry": false,
       "NIFTY": {
         "exp": 26151,
         "low": 25559,
@@ -1884,17 +1872,17 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 83097,
-        "high": 86945,
-        "band": 1924,
+        "exp": 83339,
+        "low": 81453,
+        "high": 85225,
+        "band": 1886,
         "bandPct": 2.3,
         "conf": 43,
         "kind": "uncertainty cone"
       }
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "dayN": 9,
       "isExpiry": false,
       "NIFTY": {
@@ -1916,19 +1904,19 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 82980,
-        "high": 87062,
-        "band": 2041,
+        "exp": 83339,
+        "low": 81339,
+        "high": 85339,
+        "band": 2000,
         "bandPct": 2.4,
         "conf": 43,
         "kind": "uncertainty cone"
       }
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "dayN": 10,
-      "isExpiry": false,
+      "isExpiry": true,
       "NIFTY": {
         "exp": 26151,
         "low": 25489,
@@ -1948,19 +1936,19 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 82870,
-        "high": 87172,
-        "band": 2151,
+        "exp": 83339,
+        "low": 81231,
+        "high": 85447,
+        "band": 2108,
         "bandPct": 2.5,
         "conf": 42,
         "kind": "uncertainty cone"
       }
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "dayN": 11,
-      "isExpiry": true,
+      "isExpiry": false,
       "NIFTY": {
         "exp": 26151,
         "low": 25457,
@@ -1980,19 +1968,19 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 82765,
-        "high": 87277,
-        "band": 2256,
+        "exp": 83339,
+        "low": 81128,
+        "high": 85550,
+        "band": 2211,
         "bandPct": 2.7,
         "conf": 41,
         "kind": "uncertainty cone"
       }
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "dayN": 12,
-      "isExpiry": false,
+      "isExpiry": true,
       "NIFTY": {
         "exp": 26151,
         "low": 25426,
@@ -2012,19 +2000,19 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 82665,
-        "high": 87377,
-        "band": 2356,
+        "exp": 83339,
+        "low": 81029,
+        "high": 85649,
+        "band": 2310,
         "bandPct": 2.8,
         "conf": 41,
         "kind": "uncertainty cone"
       }
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "dayN": 13,
-      "isExpiry": true,
+      "isExpiry": false,
       "NIFTY": {
         "exp": 26151,
         "low": 25397,
@@ -2044,17 +2032,17 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 82569,
-        "high": 87473,
-        "band": 2452,
+        "exp": 83339,
+        "low": 80935,
+        "high": 85743,
+        "band": 2404,
         "bandPct": 2.9,
         "conf": 40,
         "kind": "uncertainty cone"
       }
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "dayN": 14,
       "isExpiry": false,
       "NIFTY": {
@@ -2076,19 +2064,19 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 82476,
-        "high": 87566,
-        "band": 2545,
+        "exp": 83339,
+        "low": 80844,
+        "high": 85834,
+        "band": 2495,
         "bandPct": 3,
         "conf": 40,
         "kind": "uncertainty cone"
       }
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "dayN": 15,
-      "isExpiry": false,
+      "isExpiry": true,
       "NIFTY": {
         "exp": 26151,
         "low": 25341,
@@ -2108,19 +2096,19 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 82387,
-        "high": 87655,
-        "band": 2634,
+        "exp": 83339,
+        "low": 80757,
+        "high": 85921,
+        "band": 2582,
         "bandPct": 3.1,
         "conf": 39,
         "kind": "uncertainty cone"
       }
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "dayN": 16,
-      "isExpiry": true,
+      "isExpiry": false,
       "NIFTY": {
         "exp": 26151,
         "low": 25314,
@@ -2140,19 +2128,19 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 82300,
-        "high": 87742,
-        "band": 2721,
+        "exp": 83339,
+        "low": 80672,
+        "high": 86006,
+        "band": 2667,
         "bandPct": 3.2,
         "conf": 38,
         "kind": "uncertainty cone"
       }
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "dayN": 17,
-      "isExpiry": false,
+      "isExpiry": true,
       "NIFTY": {
         "exp": 26151,
         "low": 25288,
@@ -2172,19 +2160,19 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 82217,
-        "high": 87825,
-        "band": 2804,
+        "exp": 83339,
+        "low": 80590,
+        "high": 86088,
+        "band": 2749,
         "bandPct": 3.3,
         "conf": 38,
         "kind": "uncertainty cone"
       }
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "dayN": 18,
-      "isExpiry": true,
+      "isExpiry": false,
       "NIFTY": {
         "exp": 26151,
         "low": 25263,
@@ -2204,17 +2192,17 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 82135,
-        "high": 87907,
-        "band": 2886,
+        "exp": 83339,
+        "low": 80510,
+        "high": 86168,
+        "band": 2829,
         "bandPct": 3.4,
         "conf": 37,
         "kind": "uncertainty cone"
       }
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "dayN": 19,
       "isExpiry": false,
       "NIFTY": {
@@ -2236,19 +2224,19 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 82056,
-        "high": 87986,
-        "band": 2965,
+        "exp": 83339,
+        "low": 80433,
+        "high": 86245,
+        "band": 2906,
         "bandPct": 3.5,
         "conf": 37,
         "kind": "uncertainty cone"
       }
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "dayN": 20,
-      "isExpiry": false,
+      "isExpiry": true,
       "NIFTY": {
         "exp": 26151,
         "low": 25215,
@@ -2268,19 +2256,19 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 81979,
-        "high": 88063,
-        "band": 3042,
+        "exp": 83339,
+        "low": 80357,
+        "high": 86321,
+        "band": 2982,
         "bandPct": 3.6,
         "conf": 36,
         "kind": "uncertainty cone"
       }
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "dayN": 21,
-      "isExpiry": true,
+      "isExpiry": false,
       "NIFTY": {
         "exp": 26151,
         "low": 25192,
@@ -2300,19 +2288,19 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 81904,
-        "high": 88138,
-        "band": 3117,
+        "exp": 83339,
+        "low": 80284,
+        "high": 86394,
+        "band": 3055,
         "bandPct": 3.7,
         "conf": 35,
         "kind": "uncertainty cone"
       }
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "dayN": 22,
-      "isExpiry": false,
+      "isExpiry": true,
       "NIFTY": {
         "exp": 26151,
         "low": 25170,
@@ -2332,44 +2320,12 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 85021,
-        "low": 81831,
-        "high": 88211,
-        "band": 3190,
+        "exp": 83339,
+        "low": 80212,
+        "high": 86466,
+        "band": 3127,
         "bandPct": 3.8,
         "conf": 35,
-        "kind": "uncertainty cone"
-      }
-    },
-    {
-      "date": "2026-12-31",
-      "dayN": 23,
-      "isExpiry": true,
-      "NIFTY": {
-        "exp": 26151,
-        "low": 25148,
-        "high": 27154,
-        "band": 1003,
-        "bandPct": 3.8,
-        "conf": 34,
-        "kind": "uncertainty cone"
-      },
-      "BANKNIFTY": {
-        "exp": 64787,
-        "low": 61680,
-        "high": 67894,
-        "band": 3107,
-        "bandPct": 4.8,
-        "conf": 34,
-        "kind": "uncertainty cone"
-      },
-      "SENSEX": {
-        "exp": 85021,
-        "low": 81759,
-        "high": 88283,
-        "band": 3262,
-        "bandPct": 3.8,
-        "conf": 34,
         "kind": "uncertainty cone"
       }
     }
@@ -2719,7 +2675,7 @@
   "histHitRate": 40,
   "hitRate": 83,
   "resolved": 6,
-  "updatedAt": "2026-11-30T10:30:43.880Z",
+  "updatedAt": "2026-12-01T01:22:04.320Z",
   "dirHitRate": 25,
   "dirResolved": 4,
   "regimeAcc": {
