@@ -3,7 +3,7 @@
   "startedAt": "2026-12-01",
   "open": {},
   "closed": [],
-  "updatedAt": "2026-12-01T10:31:01.342Z",
+  "updatedAt": "2026-12-02T10:31:04.952Z",
   "equity": 3000000,
   "stats": {
     "equity": 3000000,
@@ -22,7 +22,7 @@
         "max": 10,
         "mtdPct": 0,
         "mtdPnl": 0,
-        "expectMin": 0.23,
+        "expectMin": 0.47,
         "projected": 0,
         "status": "behind"
       }
@@ -40,7 +40,7 @@
         "max": 15,
         "mtdPct": 0,
         "mtdPnl": 0,
-        "expectMin": 0.33,
+        "expectMin": 0.67,
         "projected": 0,
         "status": "behind"
       }
@@ -525,6 +525,38 @@
       }
     ],
     "dailyLog": [
+      {
+        "day": "2026-12-01",
+        "startCapital": 3000000,
+        "endCapital": 3000000,
+        "pnl": 0,
+        "pct": 0,
+        "sleeves": {
+          "CASH": {
+            "startCapital": 1000000,
+            "endCapital": 1000000,
+            "pnl": 0,
+            "trades": 0,
+            "winRate": null
+          },
+          "FO": {
+            "startCapital": 1000000,
+            "endCapital": 1000000,
+            "pnl": 0,
+            "trades": 0,
+            "winRate": null
+          },
+          "DAILY": {
+            "startCapital": 1000000,
+            "endCapital": 1000000,
+            "pnl": 0,
+            "trades": 0,
+            "winRate": null
+          }
+        },
+        "trades": [],
+        "mistakes": []
+      },
       {
         "day": "2026-11-30",
         "startCapital": 3000000,
@@ -3480,131 +3512,6 @@
         },
         "trades": [],
         "mistakes": []
-      },
-      {
-        "day": "2026-09-01",
-        "startCapital": 3000000,
-        "endCapital": 2982822,
-        "pnl": -17178,
-        "pct": -0.57,
-        "sleeves": {
-          "CASH": {
-            "startCapital": 1000000,
-            "endCapital": 1000000,
-            "pnl": 0,
-            "trades": 0,
-            "winRate": null
-          },
-          "FO": {
-            "startCapital": 1000000,
-            "endCapital": 985335,
-            "pnl": -14665,
-            "trades": 3,
-            "winRate": 33.3
-          },
-          "DAILY": {
-            "startCapital": 1000000,
-            "endCapital": 997487,
-            "pnl": -2513,
-            "trades": 6,
-            "winRate": 16.7
-          }
-        },
-        "trades": [
-          {
-            "sym": "SAIL",
-            "sleeve": "FO",
-            "dir": "BUY",
-            "result": "LOSS",
-            "pnl": -2707,
-            "pct": -19.2,
-            "partial": false
-          },
-          {
-            "sym": "SAIL",
-            "sleeve": "DAILY",
-            "dir": "LONG",
-            "result": "LOSS",
-            "pnl": -1215,
-            "pct": -1.22,
-            "partial": false
-          },
-          {
-            "sym": "SIEMENS",
-            "sleeve": "FO",
-            "dir": "LONG",
-            "result": "WIN",
-            "pnl": 659,
-            "pct": 5.3,
-            "partial": false
-          },
-          {
-            "sym": "BHEL",
-            "sleeve": "DAILY",
-            "dir": "LONG",
-            "result": "LOSS",
-            "pnl": -1195,
-            "pct": -1.2,
-            "partial": false
-          },
-          {
-            "sym": "FORCEMOT",
-            "sleeve": "FO",
-            "dir": "BULLISH",
-            "result": "LOSS",
-            "pnl": -8100,
-            "pct": -100,
-            "partial": false
-          },
-          {
-            "sym": "TCS",
-            "sleeve": "DAILY",
-            "dir": "LONG",
-            "result": "WIN",
-            "pnl": 861,
-            "pct": 0.87,
-            "partial": false
-          },
-          {
-            "sym": "OBEROIRLTY",
-            "sleeve": "DAILY",
-            "dir": "LONG",
-            "result": "LOSS",
-            "pnl": -69,
-            "pct": -0.07,
-            "partial": false
-          },
-          {
-            "sym": "SIEMENS",
-            "sleeve": "DAILY",
-            "dir": "LONG",
-            "result": "LOSS",
-            "pnl": -506,
-            "pct": -0.52,
-            "partial": false
-          },
-          {
-            "sym": "POLICYBZR",
-            "sleeve": "DAILY",
-            "dir": "LONG",
-            "result": "LOSS",
-            "pnl": -389,
-            "pct": -0.39,
-            "partial": false
-          }
-        ],
-        "mistakes": [
-          {
-            "category": "daily scalp stopped (intraday noise)",
-            "count": 5,
-            "fix": "enter only on a reclaim of VWAP/POC with volume; skip the first 15 min noise"
-          },
-          {
-            "category": "gave back an open gain",
-            "count": 2,
-            "fix": "trail sooner — book part at +40% and pull the stop to cost-to-cost so a winner never becomes a loser"
-          }
-        ]
       }
     ],
     "integrity": {
@@ -3612,7 +3519,7 @@
       "count": 0,
       "critical": 0,
       "issues": [],
-      "checkedAt": "2026-12-01T10:31:01.342Z"
+      "checkedAt": "2026-12-02T10:31:04.952Z"
     },
     "compliance": {
       "clean": true,
@@ -3673,7 +3580,7 @@
         "averagedThisMonth": 0,
         "pyramidedOpen": 0
       },
-      "checkedAt": "2026-12-01T10:31:01.342Z"
+      "checkedAt": "2026-12-02T10:31:04.952Z"
     }
   },
   "capitalCash": 1000000,
@@ -4711,7 +4618,7 @@
   ],
   "dailyResetToken": "2026-08-12",
   "monthKey": "2026-12",
-  "dayKey": "2026-12-01",
+  "dayKey": "2026-12-02",
   "dayOpenEquity": 3000000,
   "dayOpenSleeve": {
     "CASH": 1000000,
@@ -11259,6 +11166,38 @@
     },
     {
       "day": "2026-11-30",
+      "startCapital": 3000000,
+      "endCapital": 3000000,
+      "pnl": 0,
+      "pct": 0,
+      "sleeves": {
+        "CASH": {
+          "startCapital": 1000000,
+          "endCapital": 1000000,
+          "pnl": 0,
+          "trades": 0,
+          "winRate": null
+        },
+        "FO": {
+          "startCapital": 1000000,
+          "endCapital": 1000000,
+          "pnl": 0,
+          "trades": 0,
+          "winRate": null
+        },
+        "DAILY": {
+          "startCapital": 1000000,
+          "endCapital": 1000000,
+          "pnl": 0,
+          "trades": 0,
+          "winRate": null
+        }
+      },
+      "trades": [],
+      "mistakes": []
+    },
+    {
+      "day": "2026-12-01",
       "startCapital": 3000000,
       "endCapital": 3000000,
       "pnl": 0,
