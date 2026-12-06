@@ -10,7 +10,7 @@
       "pcr": 1.03,
       "atm": 25700,
       "expiry": "08DEC2026",
-      "dExp": 3,
+      "dExp": 2,
       "isExpiry": false,
       "distPct": 0,
       "casRegime": "VOLATILE",
@@ -23,17 +23,17 @@
       "pinStrength": 58,
       "gammaMag": 33,
       "flow": {
-        "callChg": -49233275,
-        "putChg": -27390025,
-        "bias": 0.115,
-        "label": "call covering (squeeze ↑) + put covering (support ↓)",
+        "callChg": 9496305,
+        "putChg": 17307030,
+        "bias": 0.094,
+        "label": "call writing (cap ↑) + put writing (floor ↑)",
         "dir": "up"
       },
       "drivers": [
         {
           "dir": "up",
           "w": 1,
-          "text": "Intraday OI flow: call covering (squeeze ↑) + put covering (support ↓) (ΔCE -49233275 · ΔPE -27390025)"
+          "text": "Intraday OI flow: call writing (cap ↑) + put writing (floor ↑) (ΔCE +9496305 · ΔPE +17307030)"
         },
         {
           "dir": "down",
@@ -46,10 +46,10 @@
           "text": "Max-pain pin 25700 (0% vs spot) · pin strength 58/100"
         }
       ],
-      "mechanics": "Spot 25698.9 is BELOW the gamma-flip 25700 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call covering (squeeze ↑) + put covering (support ↓); net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
+      "mechanics": "Spot 25698.9 is BELOW the gamma-flip 25700 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call writing (cap ↑) + put writing (floor ↑); net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
       "why": [
-        "Spot 25698.9 is BELOW the gamma-flip 25700 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call covering (squeeze ↑) + put covering (support ↓); net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
-        "▲ Intraday OI flow: call covering (squeeze ↑) + put covering (support ↓) (ΔCE -49233275 · ΔPE -27390025)",
+        "Spot 25698.9 is BELOW the gamma-flip 25700 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call writing (cap ↑) + put writing (floor ↑); net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
+        "▲ Intraday OI flow: call writing (cap ↑) + put writing (floor ↑) (ΔCE +9496305 · ΔPE +17307030)",
         "▼ NEG GAMMA (flip 25700) · dealer pressure 33/100 — AMPLIFIES the close",
         "■ Max-pain pin 25700 (0% vs spot) · pin strength 58/100"
       ],
@@ -105,7 +105,7 @@
       "pcr": 0.95,
       "atm": 64100,
       "expiry": "29DEC2026",
-      "dExp": 24,
+      "dExp": 23,
       "isExpiry": false,
       "distPct": -0.19,
       "casRegime": "VOLATILE",
@@ -118,22 +118,22 @@
       "pinStrength": 21,
       "gammaMag": 7,
       "flow": {
-        "callChg": 534840,
-        "putChg": 581910,
-        "bias": 0.011,
+        "callChg": 380520,
+        "putChg": 565800,
+        "bias": 0.041,
         "label": "call writing (cap ↑) + put writing (floor ↑)",
         "dir": "up"
       },
       "drivers": [
         {
+          "dir": "up",
+          "w": 0.82,
+          "text": "Intraday OI flow: call writing (cap ↑) + put writing (floor ↑) (ΔCE +380520 · ΔPE +565800)"
+        },
+        {
           "dir": "down",
           "w": 0.47,
           "text": "Max-pain pin 64000 (-0.19% vs spot) · pin strength 21/100"
-        },
-        {
-          "dir": "up",
-          "w": 0.22,
-          "text": "Intraday OI flow: call writing (cap ↑) + put writing (floor ↑) (ΔCE +534840 · ΔPE +581910)"
         },
         {
           "dir": "down",
@@ -144,8 +144,8 @@
       "mechanics": "Spot 64118.75 is BELOW the gamma-flip 64500 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call writing (cap ↑) + put writing (floor ↑); net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
       "why": [
         "Spot 64118.75 is BELOW the gamma-flip 64500 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call writing (cap ↑) + put writing (floor ↑); net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
+        "▲ Intraday OI flow: call writing (cap ↑) + put writing (floor ↑) (ΔCE +380520 · ΔPE +565800)",
         "▼ Max-pain pin 64000 (-0.19% vs spot) · pin strength 21/100",
-        "▲ Intraday OI flow: call writing (cap ↑) + put writing (floor ↑) (ΔCE +534840 · ΔPE +581910)",
         "▼ NEG GAMMA (flip 64500) · dealer pressure 7/100 — AMPLIFIES the close"
       ],
       "magnets": [
@@ -2639,7 +2639,7 @@
   "histHitRate": 40,
   "hitRate": 83,
   "resolved": 6,
-  "updatedAt": "2026-12-05T10:30:52.583Z",
+  "updatedAt": "2026-12-06T10:31:14.412Z",
   "dirHitRate": 25,
   "dirResolved": 4,
   "regimeAcc": {
