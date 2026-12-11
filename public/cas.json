@@ -19,22 +19,11 @@
       "band": 129,
       "magnitude": "normal",
       "direction": "UP",
-      "confidence": 52,
+      "confidence": 57,
       "pinStrength": 37,
       "gammaMag": 28,
-      "flow": {
-        "callChg": 17002245,
-        "putChg": 11487775,
-        "bias": -0.069,
-        "label": "call writing (cap ↑) + put writing (floor ↑)",
-        "dir": "down"
-      },
+      "flow": null,
       "drivers": [
-        {
-          "dir": "down",
-          "w": 1,
-          "text": "Intraday OI flow: call writing (cap ↑) + put writing (floor ↑) (ΔCE +17002245 · ΔPE +11487775)"
-        },
         {
           "dir": "up",
           "w": 0.77,
@@ -46,10 +35,9 @@
           "text": "NEG GAMMA (flip 26000) · dealer pressure 28/100 — AMPLIFIES the close"
         }
       ],
-      "mechanics": "Spot 25719.45 is BELOW the gamma-flip 26000 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call writing (cap ↑) + put writing (floor ↑); net tilt bearish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
+      "mechanics": "Spot 25719.45 is BELOW the gamma-flip 26000 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: n/a; net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
       "why": [
-        "Spot 25719.45 is BELOW the gamma-flip 26000 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call writing (cap ↑) + put writing (floor ↑); net tilt bearish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
-        "▼ Intraday OI flow: call writing (cap ↑) + put writing (floor ↑) (ΔCE +17002245 · ΔPE +11487775)",
+        "Spot 25719.45 is BELOW the gamma-flip 26000 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: n/a; net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
         "▲ Max-pain pin 25800 (+0.31% vs spot) · pin strength 37/100",
         "▼ NEG GAMMA (flip 26000) · dealer pressure 28/100 — AMPLIFIES the close"
       ],
@@ -85,12 +73,12 @@
           "pe": 1546870
         }
       ],
-      "tilt": -0.03,
+      "tilt": 0.77,
       "window": "15:15–15:30 IST",
       "lean": "VOLATILE",
       "bias": "up",
       "predictedClose": 25874,
-      "footprintScore": 0,
+      "footprintScore": 0.8,
       "target": 25874,
       "dirWord": "BULLISH",
       "instBias": null
@@ -114,22 +102,11 @@
       "band": 319,
       "magnitude": "normal",
       "direction": "UP",
-      "confidence": 61,
+      "confidence": 56,
       "pinStrength": 20,
       "gammaMag": 8,
-      "flow": {
-        "callChg": -519870,
-        "putChg": -200100,
-        "bias": 0.046,
-        "label": "call covering (squeeze ↑) + put covering (support ↓)",
-        "dir": "up"
-      },
+      "flow": null,
       "drivers": [
-        {
-          "dir": "up",
-          "w": 0.92,
-          "text": "Intraday OI flow: call covering (squeeze ↑) + put covering (support ↓) (ΔCE -519870 · ΔPE -200100)"
-        },
         {
           "dir": "up",
           "w": 0.5,
@@ -141,10 +118,9 @@
           "text": "NEG GAMMA (flip 64400) · dealer pressure 8/100 — AMPLIFIES the close"
         }
       ],
-      "mechanics": "Spot 63869.55 is BELOW the gamma-flip 64400 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call covering (squeeze ↑) + put covering (support ↓); net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
+      "mechanics": "Spot 63869.55 is BELOW the gamma-flip 64400 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: n/a; net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
       "why": [
-        "Spot 63869.55 is BELOW the gamma-flip 64400 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call covering (squeeze ↑) + put covering (support ↓); net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
-        "▲ Intraday OI flow: call covering (squeeze ↑) + put covering (support ↓) (ΔCE -519870 · ΔPE -200100)",
+        "Spot 63869.55 is BELOW the gamma-flip 64400 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: n/a; net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
         "▲ Max-pain pin 64000 (+0.2% vs spot) · pin strength 20/100",
         "▼ NEG GAMMA (flip 64400) · dealer pressure 8/100 — AMPLIFIES the close"
       ],
@@ -180,12 +156,12 @@
           "pe": 119820
         }
       ],
-      "tilt": 1.3,
+      "tilt": 0.5,
       "window": "15:15–15:30 IST",
       "lean": "VOLATILE",
       "bias": "up",
       "predictedClose": 64253,
-      "footprintScore": 1.3,
+      "footprintScore": 0.5,
       "target": 64253,
       "dirWord": "BULLISH",
       "instBias": null
@@ -1743,7 +1719,7 @@
         "high": 26003,
         "band": 129,
         "bandPct": 0.5,
-        "conf": 52,
+        "conf": 57,
         "kind": "live footprint"
       },
       "BANKNIFTY": {
@@ -1752,7 +1728,7 @@
         "high": 64572,
         "band": 319,
         "bandPct": 0.5,
-        "conf": 61,
+        "conf": 56,
         "kind": "live footprint"
       },
       "SENSEX": {
@@ -2527,7 +2503,7 @@
   "histHitRate": 40,
   "hitRate": 83,
   "resolved": 6,
-  "updatedAt": "2026-12-11T03:07:52.803Z",
+  "updatedAt": "2026-12-11T03:18:50.260Z",
   "dirHitRate": 25,
   "dirResolved": 4,
   "regimeAcc": {
