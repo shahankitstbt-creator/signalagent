@@ -1,172 +1,5 @@
 {
-  "live": {
-    "NIFTY": {
-      "spot": 25921.8,
-      "maxPain": 25900,
-      "callWall": 26000,
-      "putWall": 25700,
-      "gammaFlip": 25900,
-      "regime": "POS GAMMA",
-      "pcr": 1.19,
-      "atm": 25900,
-      "expiry": "15DEC2026",
-      "dExp": 3,
-      "isExpiry": false,
-      "distPct": -0.08,
-      "casRegime": "PINNED",
-      "expectedClose": 25900,
-      "expectedMovePct": -0.08,
-      "band": 39,
-      "magnitude": "quiet",
-      "direction": "FLAT",
-      "confidence": 71,
-      "pinStrength": 57,
-      "gammaMag": 30,
-      "flow": null,
-      "drivers": [
-        {
-          "dir": "flat",
-          "w": 0.3,
-          "text": "POS GAMMA (flip 25900) · dealer pressure 30/100 — suppresses the close"
-        },
-        {
-          "dir": "down",
-          "w": 0.2,
-          "text": "Max-pain pin 25900 (-0.08% vs spot) · pin strength 57/100"
-        }
-      ],
-      "mechanics": "POSITIVE gamma + pin strength 57/100 at max pain 25900 (3d to expiry). Writers defend 25900 and dealers sell strength / buy weakness, so the 15:15–15:30 auction CONVERGES to ≈25900. Quiet close, not a trend.",
-      "why": [
-        "POSITIVE gamma + pin strength 57/100 at max pain 25900 (3d to expiry). Writers defend 25900 and dealers sell strength / buy weakness, so the 15:15–15:30 auction CONVERGES to ≈25900. Quiet close, not a trend.",
-        "■ POS GAMMA (flip 25900) · dealer pressure 30/100 — suppresses the close",
-        "▼ Max-pain pin 25900 (-0.08% vs spot) · pin strength 57/100"
-      ],
-      "magnets": [
-        {
-          "k": 26000,
-          "ce": 10291125,
-          "pe": 5603780
-        },
-        {
-          "k": 25800,
-          "ce": 5189470,
-          "pe": 8721375
-        },
-        {
-          "k": 25900,
-          "ce": 6742645,
-          "pe": 6997380
-        },
-        {
-          "k": 25700,
-          "ce": 2701530,
-          "pe": 10306010
-        },
-        {
-          "k": 25600,
-          "ce": 1177605,
-          "pe": 9449570
-        },
-        {
-          "k": 25750,
-          "ce": 1805310,
-          "pe": 6886490
-        }
-      ],
-      "tilt": -0.2,
-      "window": "15:15–15:30 IST",
-      "lean": "PINNED",
-      "bias": "flat",
-      "predictedClose": 25900,
-      "footprintScore": -0.2,
-      "target": 25900,
-      "dirWord": "NEUTRAL",
-      "instBias": null
-    },
-    "BANKNIFTY": {
-      "spot": 64552.9,
-      "maxPain": 64500,
-      "callWall": 65000,
-      "putWall": 65000,
-      "gammaFlip": 64500,
-      "regime": "POS GAMMA",
-      "pcr": 0.82,
-      "atm": 64600,
-      "expiry": "29DEC2026",
-      "dExp": 17,
-      "isExpiry": false,
-      "distPct": -0.08,
-      "casRegime": "TILTED",
-      "expectedClose": 64540,
-      "expectedMovePct": -0.02,
-      "band": 194,
-      "magnitude": "normal",
-      "direction": "DOWN",
-      "confidence": 51,
-      "pinStrength": 13,
-      "gammaMag": 12,
-      "flow": null,
-      "drivers": [
-        {
-          "dir": "down",
-          "w": 0.2,
-          "text": "Max-pain pin 64500 (-0.08% vs spot) · pin strength 13/100"
-        },
-        {
-          "dir": "flat",
-          "w": 0.12,
-          "text": "POS GAMMA (flip 64500) · dealer pressure 12/100 — suppresses the close"
-        }
-      ],
-      "mechanics": "No strong pin or gamma signal. Mild DOWN tilt from flow (n/a) + FII positioning → low-conviction close near 64540.",
-      "why": [
-        "No strong pin or gamma signal. Mild DOWN tilt from flow (n/a) + FII positioning → low-conviction close near 64540.",
-        "▼ Max-pain pin 64500 (-0.08% vs spot) · pin strength 13/100",
-        "■ POS GAMMA (flip 64500) · dealer pressure 12/100 — suppresses the close"
-      ],
-      "magnets": [
-        {
-          "k": 65000,
-          "ce": 1298580,
-          "pe": 874560
-        },
-        {
-          "k": 64000,
-          "ce": 811560,
-          "pe": 865350
-        },
-        {
-          "k": 64500,
-          "ce": 499860,
-          "pe": 416430
-        },
-        {
-          "k": 64600,
-          "ce": 204120,
-          "pe": 143580
-        },
-        {
-          "k": 64800,
-          "ce": 157500,
-          "pe": 161220
-        },
-        {
-          "k": 64300,
-          "ce": 130170,
-          "pe": 151950
-        }
-      ],
-      "tilt": -0.2,
-      "window": "15:15–15:30 IST",
-      "lean": "TILTED",
-      "bias": "down",
-      "predictedClose": 64540,
-      "footprintScore": -0.2,
-      "target": 64540,
-      "dirWord": "BEARISH",
-      "instBias": null
-    }
-  },
+  "live": {},
   "history": [
     {
       "date": "2026-08-31",
@@ -1726,22 +1559,22 @@
       "dayN": 1,
       "isExpiry": false,
       "NIFTY": {
-        "exp": 25900,
-        "low": 25861,
-        "high": 25939,
-        "band": 39,
-        "bandPct": 0.2,
-        "conf": 71,
-        "kind": "live footprint"
+        "exp": 25922,
+        "low": 25715,
+        "high": 26129,
+        "band": 207,
+        "bandPct": 0.8,
+        "conf": 47,
+        "kind": "uncertainty cone"
       },
       "BANKNIFTY": {
-        "exp": 64540,
-        "low": 64346,
-        "high": 64734,
-        "band": 194,
-        "bandPct": 0.3,
-        "conf": 51,
-        "kind": "live footprint"
+        "exp": 64553,
+        "low": 63907,
+        "high": 65199,
+        "band": 646,
+        "bandPct": 1,
+        "conf": 47,
+        "kind": "uncertainty cone"
       },
       "SENSEX": {
         "exp": 84605,
@@ -1758,22 +1591,22 @@
       "dayN": 2,
       "isExpiry": true,
       "NIFTY": {
-        "exp": 25900,
-        "low": 25744,
-        "high": 26056,
-        "band": 156,
-        "bandPct": 0.6,
-        "conf": 52,
-        "kind": "expiry pin"
+        "exp": 25922,
+        "low": 25629,
+        "high": 26215,
+        "band": 293,
+        "bandPct": 1.1,
+        "conf": 47,
+        "kind": "uncertainty cone"
       },
       "BANKNIFTY": {
-        "exp": 64500,
-        "low": 64113,
-        "high": 64887,
-        "band": 387,
-        "bandPct": 0.6,
-        "conf": 52,
-        "kind": "expiry pin"
+        "exp": 64553,
+        "low": 63640,
+        "high": 65466,
+        "band": 913,
+        "bandPct": 1.4,
+        "conf": 47,
+        "kind": "uncertainty cone"
       },
       "SENSEX": {
         "exp": 84605,
@@ -1822,22 +1655,22 @@
       "dayN": 4,
       "isExpiry": true,
       "NIFTY": {
-        "exp": 25900,
-        "low": 25744,
-        "high": 26056,
-        "band": 156,
-        "bandPct": 0.6,
-        "conf": 52,
-        "kind": "expiry pin"
+        "exp": 25922,
+        "low": 25507,
+        "high": 26337,
+        "band": 415,
+        "bandPct": 1.6,
+        "conf": 46,
+        "kind": "uncertainty cone"
       },
       "BANKNIFTY": {
-        "exp": 64500,
-        "low": 64113,
-        "high": 64887,
-        "band": 387,
-        "bandPct": 0.6,
-        "conf": 52,
-        "kind": "expiry pin"
+        "exp": 64553,
+        "low": 63262,
+        "high": 65844,
+        "band": 1291,
+        "bandPct": 2,
+        "conf": 46,
+        "kind": "uncertainty cone"
       },
       "SENSEX": {
         "exp": 84605,
@@ -2515,7 +2348,7 @@
   "histHitRate": 40,
   "hitRate": 83,
   "resolved": 6,
-  "updatedAt": "2026-12-12T03:14:35.998Z",
+  "updatedAt": "2026-12-12T10:30:37.738Z",
   "dirHitRate": 25,
   "dirResolved": 4,
   "regimeAcc": {
