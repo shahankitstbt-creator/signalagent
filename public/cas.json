@@ -7,92 +7,92 @@
       "putWall": 25700,
       "gammaFlip": 25900,
       "regime": "POS GAMMA",
-      "pcr": 1.18,
+      "pcr": 1.19,
       "atm": 25900,
       "expiry": "15DEC2026",
-      "dExp": 4,
+      "dExp": 3,
       "isExpiry": false,
       "distPct": -0.08,
-      "casRegime": "TILTED",
-      "expectedClose": 25917,
-      "expectedMovePct": -0.02,
-      "band": 78,
-      "magnitude": "normal",
-      "direction": "DOWN",
-      "confidence": 51,
-      "pinStrength": 36,
-      "gammaMag": 31,
+      "casRegime": "PINNED",
+      "expectedClose": 25900,
+      "expectedMovePct": -0.08,
+      "band": 39,
+      "magnitude": "quiet",
+      "direction": "FLAT",
+      "confidence": 71,
+      "pinStrength": 57,
+      "gammaMag": 30,
       "flow": {
-        "callChg": 0,
-        "putChg": 0,
-        "bias": 0,
-        "label": "OI steady",
-        "dir": "flat"
+        "callChg": 19997900,
+        "putChg": 30204005,
+        "bias": 0.13,
+        "label": "call writing (cap ↑) + put writing (floor ↑)",
+        "dir": "up"
       },
       "drivers": [
         {
+          "dir": "up",
+          "w": 1,
+          "text": "Intraday OI flow: call writing (cap ↑) + put writing (floor ↑) (ΔCE +19997900 · ΔPE +30204005)"
+        },
+        {
           "dir": "flat",
-          "w": 0.31,
-          "text": "POS GAMMA (flip 25900) · dealer pressure 31/100 — suppresses the close"
+          "w": 0.3,
+          "text": "POS GAMMA (flip 25900) · dealer pressure 30/100 — suppresses the close"
         },
         {
           "dir": "down",
           "w": 0.2,
-          "text": "Max-pain pin 25900 (-0.08% vs spot) · pin strength 36/100"
-        },
-        {
-          "dir": "flat",
-          "w": 0,
-          "text": "Intraday OI flow: OI steady (ΔCE 0 · ΔPE 0)"
+          "text": "Max-pain pin 25900 (-0.08% vs spot) · pin strength 57/100"
         }
       ],
-      "mechanics": "No strong pin or gamma signal. Mild DOWN tilt from flow (OI steady) + FII positioning → low-conviction close near 25917.",
+      "mechanics": "POSITIVE gamma + pin strength 57/100 at max pain 25900 (3d to expiry). Writers defend 25900 and dealers sell strength / buy weakness, so the 15:15–15:30 auction CONVERGES to ≈25900. Quiet close, not a trend.",
       "why": [
-        "No strong pin or gamma signal. Mild DOWN tilt from flow (OI steady) + FII positioning → low-conviction close near 25917.",
-        "■ POS GAMMA (flip 25900) · dealer pressure 31/100 — suppresses the close",
-        "▼ Max-pain pin 25900 (-0.08% vs spot) · pin strength 36/100",
-        "■ Intraday OI flow: OI steady (ΔCE 0 · ΔPE 0)"
+        "POSITIVE gamma + pin strength 57/100 at max pain 25900 (3d to expiry). Writers defend 25900 and dealers sell strength / buy weakness, so the 15:15–15:30 auction CONVERGES to ≈25900. Quiet close, not a trend.",
+        "▲ Intraday OI flow: call writing (cap ↑) + put writing (floor ↑) (ΔCE +19997900 · ΔPE +30204005)",
+        "■ POS GAMMA (flip 25900) · dealer pressure 30/100 — suppresses the close",
+        "▼ Max-pain pin 25900 (-0.08% vs spot) · pin strength 57/100"
       ],
       "magnets": [
         {
           "k": 26000,
-          "ce": 10548070,
-          "pe": 5649150
+          "ce": 10291125,
+          "pe": 5603780
         },
         {
           "k": 25800,
-          "ce": 5265000,
-          "pe": 9136660
+          "ce": 5189470,
+          "pe": 8721375
         },
         {
           "k": 25900,
-          "ce": 6789120,
-          "pe": 7028645
+          "ce": 6742645,
+          "pe": 6997380
         },
         {
           "k": 25700,
-          "ce": 2736240,
-          "pe": 10685545
+          "ce": 2701530,
+          "pe": 10306010
         },
         {
           "k": 25600,
-          "ce": 1190540,
-          "pe": 9631635
+          "ce": 1177605,
+          "pe": 9449570
         },
         {
           "k": 25750,
-          "ce": 1823900,
-          "pe": 7046520
+          "ce": 1805310,
+          "pe": 6886490
         }
       ],
-      "tilt": -0.2,
+      "tilt": 0.6,
       "window": "15:15–15:30 IST",
-      "lean": "TILTED",
-      "bias": "down",
-      "predictedClose": 25917,
-      "footprintScore": -0.2,
-      "target": 25917,
-      "dirWord": "BEARISH",
+      "lean": "PINNED",
+      "bias": "flat",
+      "predictedClose": 25900,
+      "footprintScore": 0.6,
+      "target": 25900,
+      "dirWord": "NEUTRAL",
       "instBias": null
     },
     "BANKNIFTY": {
@@ -105,7 +105,7 @@
       "pcr": 0.82,
       "atm": 64600,
       "expiry": "29DEC2026",
-      "dExp": 18,
+      "dExp": 17,
       "isExpiry": false,
       "distPct": -0.08,
       "casRegime": "TILTED",
@@ -118,10 +118,10 @@
       "pinStrength": 13,
       "gammaMag": 12,
       "flow": {
-        "callChg": 0,
-        "putChg": 0,
-        "bias": 0,
-        "label": "OI steady",
+        "callChg": 175230,
+        "putChg": 164610,
+        "bias": -0.002,
+        "label": "call writing (cap ↑) + put writing (floor ↑)",
         "dir": "flat"
       },
       "drivers": [
@@ -137,47 +137,47 @@
         },
         {
           "dir": "flat",
-          "w": 0,
-          "text": "Intraday OI flow: OI steady (ΔCE 0 · ΔPE 0)"
+          "w": 0.04,
+          "text": "Intraday OI flow: call writing (cap ↑) + put writing (floor ↑) (ΔCE +175230 · ΔPE +164610)"
         }
       ],
-      "mechanics": "No strong pin or gamma signal. Mild DOWN tilt from flow (OI steady) + FII positioning → low-conviction close near 64540.",
+      "mechanics": "No strong pin or gamma signal. Mild DOWN tilt from flow (call writing (cap ↑) + put writing (floor ↑)) + FII positioning → low-conviction close near 64540.",
       "why": [
-        "No strong pin or gamma signal. Mild DOWN tilt from flow (OI steady) + FII positioning → low-conviction close near 64540.",
+        "No strong pin or gamma signal. Mild DOWN tilt from flow (call writing (cap ↑) + put writing (floor ↑)) + FII positioning → low-conviction close near 64540.",
         "▼ Max-pain pin 64500 (-0.08% vs spot) · pin strength 13/100",
         "■ POS GAMMA (flip 64500) · dealer pressure 12/100 — suppresses the close",
-        "■ Intraday OI flow: OI steady (ΔCE 0 · ΔPE 0)"
+        "■ Intraday OI flow: call writing (cap ↑) + put writing (floor ↑) (ΔCE +175230 · ΔPE +164610)"
       ],
       "magnets": [
         {
           "k": 65000,
-          "ce": 1300320,
-          "pe": 876090
+          "ce": 1298580,
+          "pe": 874560
         },
         {
           "k": 64000,
-          "ce": 811710,
-          "pe": 867870
+          "ce": 811560,
+          "pe": 865350
         },
         {
           "k": 64500,
-          "ce": 510000,
-          "pe": 420000
+          "ce": 499860,
+          "pe": 416430
         },
         {
           "k": 64600,
-          "ce": 203910,
-          "pe": 143430
+          "ce": 204120,
+          "pe": 143580
         },
         {
           "k": 64800,
-          "ce": 157410,
-          "pe": 161160
+          "ce": 157500,
+          "pe": 161220
         },
         {
           "k": 64300,
-          "ce": 130410,
-          "pe": 152280
+          "ce": 130170,
+          "pe": 151950
         }
       ],
       "tilt": -0.2,
@@ -1750,12 +1750,12 @@
       "dayN": 1,
       "isExpiry": false,
       "NIFTY": {
-        "exp": 25917,
-        "low": 25839,
-        "high": 25995,
-        "band": 78,
-        "bandPct": 0.3,
-        "conf": 51,
+        "exp": 25900,
+        "low": 25861,
+        "high": 25939,
+        "band": 39,
+        "bandPct": 0.2,
+        "conf": 71,
         "kind": "live footprint"
       },
       "BANKNIFTY": {
@@ -2539,7 +2539,7 @@
   "histHitRate": 40,
   "hitRate": 83,
   "resolved": 6,
-  "updatedAt": "2026-12-11T10:30:45.642Z",
+  "updatedAt": "2026-12-12T03:06:06.305Z",
   "dirHitRate": 25,
   "dirResolved": 4,
   "regimeAcc": {
