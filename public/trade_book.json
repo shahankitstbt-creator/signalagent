@@ -3,7 +3,7 @@
   "startedAt": "2026-12-01",
   "open": {},
   "closed": [],
-  "updatedAt": "2026-12-16T10:31:08.955Z",
+  "updatedAt": "2026-12-17T10:31:16.704Z",
   "equity": 3000000,
   "stats": {
     "equity": 3000000,
@@ -22,7 +22,7 @@
         "max": 10,
         "mtdPct": 0,
         "mtdPnl": 0,
-        "expectMin": 3.73,
+        "expectMin": 3.97,
         "projected": 0,
         "status": "behind"
       }
@@ -40,7 +40,7 @@
         "max": 15,
         "mtdPct": 0,
         "mtdPnl": 0,
-        "expectMin": 5.33,
+        "expectMin": 5.67,
         "projected": 0,
         "status": "behind"
       }
@@ -525,6 +525,38 @@
       }
     ],
     "dailyLog": [
+      {
+        "day": "2026-12-16",
+        "startCapital": 3000000,
+        "endCapital": 3000000,
+        "pnl": 0,
+        "pct": 0,
+        "sleeves": {
+          "CASH": {
+            "startCapital": 1000000,
+            "endCapital": 1000000,
+            "pnl": 0,
+            "trades": 0,
+            "winRate": null
+          },
+          "FO": {
+            "startCapital": 1000000,
+            "endCapital": 1000000,
+            "pnl": 0,
+            "trades": 0,
+            "winRate": null
+          },
+          "DAILY": {
+            "startCapital": 1000000,
+            "endCapital": 1000000,
+            "pnl": 0,
+            "trades": 0,
+            "winRate": null
+          }
+        },
+        "trades": [],
+        "mistakes": []
+      },
       {
         "day": "2026-12-15",
         "startCapital": 3000000,
@@ -2412,163 +2444,6 @@
         },
         "trades": [],
         "mistakes": []
-      },
-      {
-        "day": "2026-09-16",
-        "startCapital": 2668433,
-        "endCapital": 2597336,
-        "pnl": -71097,
-        "pct": -2.66,
-        "sleeves": {
-          "CASH": {
-            "startCapital": 959046,
-            "endCapital": 957030,
-            "pnl": -2016,
-            "trades": 9,
-            "winRate": 0
-          },
-          "FO": {
-            "startCapital": 726775,
-            "endCapital": 657694,
-            "pnl": -69081,
-            "trades": 3,
-            "winRate": 33.3
-          },
-          "DAILY": {
-            "startCapital": 982612,
-            "endCapital": 982612,
-            "pnl": 0,
-            "trades": 0,
-            "winRate": null
-          }
-        },
-        "trades": [
-          {
-            "sym": "KEI",
-            "sleeve": "CASH",
-            "dir": "LONG",
-            "result": "LOSS",
-            "pnl": -1497,
-            "pct": -0.94,
-            "partial": false
-          },
-          {
-            "sym": "MUTHOOTFIN",
-            "sleeve": "CASH",
-            "dir": "LONG",
-            "result": "LOSS",
-            "pnl": -776,
-            "pct": -0.79,
-            "partial": false
-          },
-          {
-            "sym": "BOSCHLTD",
-            "sleeve": "FO",
-            "dir": "SHORT",
-            "result": "LOSS",
-            "pnl": -7373,
-            "pct": -35.11,
-            "partial": false
-          },
-          {
-            "sym": "KOTAKBANK",
-            "sleeve": "CASH",
-            "dir": "LONG",
-            "result": "LOSS",
-            "pnl": -1874,
-            "pct": -1.17,
-            "partial": false
-          },
-          {
-            "sym": "INFY",
-            "sleeve": "CASH",
-            "dir": "LONG",
-            "result": "LOSS",
-            "pnl": -3101,
-            "pct": -1.94,
-            "partial": false
-          },
-          {
-            "sym": "PAGEIND",
-            "sleeve": "CASH",
-            "dir": "LONG",
-            "result": "LOSS",
-            "pnl": -2975,
-            "pct": -2.05,
-            "partial": false
-          },
-          {
-            "sym": "HINDPETRO",
-            "sleeve": "FO",
-            "dir": "SHORT",
-            "result": "LOSS",
-            "pnl": -332,
-            "pct": -2.73,
-            "partial": false
-          },
-          {
-            "sym": "OBEROIRLTY",
-            "sleeve": "CASH",
-            "dir": "LONG",
-            "result": "LOSS",
-            "pnl": -3228,
-            "pct": -2.02,
-            "partial": false
-          },
-          {
-            "sym": "HYUNDAI",
-            "sleeve": "CASH",
-            "dir": "LONG",
-            "result": "LOSS",
-            "pnl": -1697,
-            "pct": -1.06,
-            "partial": false
-          },
-          {
-            "sym": "SAIL",
-            "sleeve": "CASH",
-            "dir": "LONG",
-            "result": "LOSS",
-            "pnl": -2816,
-            "pct": -1.76,
-            "partial": false
-          },
-          {
-            "sym": "ICICIPRULI",
-            "sleeve": "FO",
-            "dir": "SHORT",
-            "result": "WIN",
-            "pnl": 562,
-            "pct": 7.59,
-            "partial": false
-          },
-          {
-            "sym": "MCX",
-            "sleeve": "CASH",
-            "dir": "LONG",
-            "result": "LOSS",
-            "pnl": -1784,
-            "pct": -1.4,
-            "partial": false
-          }
-        ],
-        "mistakes": [
-          {
-            "category": "false breakout (stopped ≤1 day)",
-            "count": 7,
-            "fix": "require a confirmed close beyond the level with above-average volume; enter the retest, not the first poke"
-          },
-          {
-            "category": "gave back an open gain",
-            "count": 2,
-            "fix": "trail sooner — book part at +40% and pull the stop to cost-to-cost so a winner never becomes a loser"
-          },
-          {
-            "category": "counter-trend reversal failed",
-            "count": 2,
-            "fix": "take a reversal ONLY after a confirmed CHoCH and never when a trend desk is positioned the opposite way"
-          }
-        ]
       }
     ],
     "integrity": {
@@ -2576,7 +2451,7 @@
       "count": 0,
       "critical": 0,
       "issues": [],
-      "checkedAt": "2026-12-16T10:31:08.955Z"
+      "checkedAt": "2026-12-17T10:31:16.704Z"
     },
     "compliance": {
       "clean": true,
@@ -2637,7 +2512,7 @@
         "averagedThisMonth": 0,
         "pyramidedOpen": 0
       },
-      "checkedAt": "2026-12-16T10:31:08.955Z"
+      "checkedAt": "2026-12-17T10:31:16.704Z"
     }
   },
   "capitalCash": 1000000,
@@ -3675,7 +3550,7 @@
   ],
   "dailyResetToken": "2026-08-12",
   "monthKey": "2026-12",
-  "dayKey": "2026-12-16",
+  "dayKey": "2026-12-17",
   "dayOpenEquity": 3000000,
   "dayOpenSleeve": {
     "CASH": 1000000,
@@ -10575,6 +10450,38 @@
     },
     {
       "day": "2026-12-15",
+      "startCapital": 3000000,
+      "endCapital": 3000000,
+      "pnl": 0,
+      "pct": 0,
+      "sleeves": {
+        "CASH": {
+          "startCapital": 1000000,
+          "endCapital": 1000000,
+          "pnl": 0,
+          "trades": 0,
+          "winRate": null
+        },
+        "FO": {
+          "startCapital": 1000000,
+          "endCapital": 1000000,
+          "pnl": 0,
+          "trades": 0,
+          "winRate": null
+        },
+        "DAILY": {
+          "startCapital": 1000000,
+          "endCapital": 1000000,
+          "pnl": 0,
+          "trades": 0,
+          "winRate": null
+        }
+      },
+      "trades": [],
+      "mistakes": []
+    },
+    {
+      "day": "2026-12-16",
       "startCapital": 3000000,
       "endCapital": 3000000,
       "pnl": 0,
