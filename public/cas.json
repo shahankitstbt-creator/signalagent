@@ -4,13 +4,13 @@
       "spot": 25728.55,
       "maxPain": 25750,
       "callWall": 26000,
-      "putWall": 25700,
+      "putWall": 25500,
       "gammaFlip": 26100,
       "regime": "NEG GAMMA",
-      "pcr": 0.97,
+      "pcr": 0.96,
       "atm": 25750,
       "expiry": "22DEC2026",
-      "dExp": 4,
+      "dExp": 3,
       "isExpiry": false,
       "distPct": 0.08,
       "casRegime": "VOLATILE",
@@ -20,12 +20,12 @@
       "magnitude": "normal",
       "direction": "DOWN",
       "confidence": 56,
-      "pinStrength": 30,
+      "pinStrength": 46,
       "gammaMag": 29,
       "flow": {
-        "callChg": 6753825,
-        "putChg": -17393740,
-        "bias": -0.192,
+        "callChg": 10822435,
+        "putChg": -2026700,
+        "bias": -0.102,
         "label": "call writing (cap ↑) + put covering (support ↓)",
         "dir": "down"
       },
@@ -33,7 +33,7 @@
         {
           "dir": "down",
           "w": 1,
-          "text": "Intraday OI flow: call writing (cap ↑) + put covering (support ↓) (ΔCE +6753825 · ΔPE -17393740)"
+          "text": "Intraday OI flow: call writing (cap ↑) + put covering (support ↓) (ΔCE +10822435 · ΔPE -2026700)"
         },
         {
           "dir": "down",
@@ -43,46 +43,46 @@
         {
           "dir": "up",
           "w": 0.2,
-          "text": "Max-pain pin 25750 (+0.08% vs spot) · pin strength 30/100"
+          "text": "Max-pain pin 25750 (+0.08% vs spot) · pin strength 46/100"
         }
       ],
       "mechanics": "Spot 25728.55 is BELOW the gamma-flip 26100 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call writing (cap ↑) + put covering (support ↓); net tilt bearish → likely DOWN, magnitude normal. (We call direction + size here, not an exact number.)",
       "why": [
         "Spot 25728.55 is BELOW the gamma-flip 26100 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call writing (cap ↑) + put covering (support ↓); net tilt bearish → likely DOWN, magnitude normal. (We call direction + size here, not an exact number.)",
-        "▼ Intraday OI flow: call writing (cap ↑) + put covering (support ↓) (ΔCE +6753825 · ΔPE -17393740)",
+        "▼ Intraday OI flow: call writing (cap ↑) + put covering (support ↓) (ΔCE +10822435 · ΔPE -2026700)",
         "▼ NEG GAMMA (flip 26100) · dealer pressure 29/100 — AMPLIFIES the close",
-        "▲ Max-pain pin 25750 (+0.08% vs spot) · pin strength 30/100"
+        "▲ Max-pain pin 25750 (+0.08% vs spot) · pin strength 46/100"
       ],
       "magnets": [
         {
           "k": 26000,
-          "ce": 13262405,
-          "pe": 2548780
+          "ce": 13137735,
+          "pe": 2531945
         },
         {
           "k": 25800,
-          "ce": 8910850,
-          "pe": 6432075
+          "ce": 8773960,
+          "pe": 6091540
         },
         {
           "k": 25700,
-          "ce": 4737720,
-          "pe": 9554155
+          "ce": 4571450,
+          "pe": 9211605
         },
         {
           "k": 25600,
-          "ce": 4025060,
-          "pe": 9513140
+          "ce": 3892980,
+          "pe": 9205755
         },
         {
           "k": 25500,
-          "ce": 2482740,
-          "pe": 9472580
+          "ce": 2421770,
+          "pe": 9311250
         },
         {
           "k": 26100,
-          "ce": 10475465,
-          "pe": 613665
+          "ce": 10475595,
+          "pe": 627315
         }
       ],
       "tilt": -0.6,
@@ -102,10 +102,10 @@
       "putWall": 64000,
       "gammaFlip": 64300,
       "regime": "NEG GAMMA",
-      "pcr": 0.83,
+      "pcr": 0.85,
       "atm": 63900,
       "expiry": "29DEC2026",
-      "dExp": 11,
+      "dExp": 10,
       "isExpiry": false,
       "distPct": 0.14,
       "casRegime": "VOLATILE",
@@ -116,68 +116,68 @@
       "direction": "UP",
       "confidence": 60,
       "pinStrength": 19,
-      "gammaMag": 10,
+      "gammaMag": 11,
       "flow": {
-        "callChg": -305190,
-        "putChg": 122580,
-        "bias": 0.059,
-        "label": "call covering (squeeze ↑) + put writing (floor ↑)",
+        "callChg": -227940,
+        "putChg": -153540,
+        "bias": 0.01,
+        "label": "call covering (squeeze ↑) + put covering (support ↓)",
         "dir": "up"
       },
       "drivers": [
-        {
-          "dir": "up",
-          "w": 1,
-          "text": "Intraday OI flow: call covering (squeeze ↑) + put writing (floor ↑) (ΔCE -305190 · ΔPE +122580)"
-        },
         {
           "dir": "up",
           "w": 0.35,
           "text": "Max-pain pin 64000 (+0.14% vs spot) · pin strength 19/100"
         },
         {
+          "dir": "up",
+          "w": 0.2,
+          "text": "Intraday OI flow: call covering (squeeze ↑) + put covering (support ↓) (ΔCE -227940 · ΔPE -153540)"
+        },
+        {
           "dir": "down",
-          "w": 0.1,
-          "text": "NEG GAMMA (flip 64300) · dealer pressure 10/100 — AMPLIFIES the close"
+          "w": 0.11,
+          "text": "NEG GAMMA (flip 64300) · dealer pressure 11/100 — AMPLIFIES the close"
         }
       ],
-      "mechanics": "Spot 63909.6 is BELOW the gamma-flip 64300 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call covering (squeeze ↑) + put writing (floor ↑); net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
+      "mechanics": "Spot 63909.6 is BELOW the gamma-flip 64300 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call covering (squeeze ↑) + put covering (support ↓); net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
       "why": [
-        "Spot 63909.6 is BELOW the gamma-flip 64300 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call covering (squeeze ↑) + put writing (floor ↑); net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
-        "▲ Intraday OI flow: call covering (squeeze ↑) + put writing (floor ↑) (ΔCE -305190 · ΔPE +122580)",
+        "Spot 63909.6 is BELOW the gamma-flip 64300 → NEGATIVE gamma: dealers hedge WITH the move (sell weakness / buy strength), so the 15:15–15:30 window AMPLIFIES. This is the regime behind the sudden 1–2% closing swings. Flow: call covering (squeeze ↑) + put covering (support ↓); net tilt bullish → likely UP, magnitude normal. (We call direction + size here, not an exact number.)",
         "▲ Max-pain pin 64000 (+0.14% vs spot) · pin strength 19/100",
-        "▼ NEG GAMMA (flip 64300) · dealer pressure 10/100 — AMPLIFIES the close"
+        "▲ Intraday OI flow: call covering (squeeze ↑) + put covering (support ↓) (ΔCE -227940 · ΔPE -153540)",
+        "▼ NEG GAMMA (flip 64300) · dealer pressure 11/100 — AMPLIFIES the close"
       ],
       "magnets": [
         {
           "k": 64000,
-          "ce": 919920,
-          "pe": 759240
+          "ce": 920700,
+          "pe": 756540
         },
         {
           "k": 64500,
-          "ce": 699360,
-          "pe": 310230
+          "ce": 638190,
+          "pe": 309240
         },
         {
           "k": 63500,
-          "ce": 431190,
-          "pe": 528600
+          "ce": 398280,
+          "pe": 527700
         },
         {
           "k": 64600,
-          "ce": 212280,
-          "pe": 115650
+          "ce": 213510,
+          "pe": 115590
         },
         {
           "k": 64300,
-          "ce": 223950,
-          "pe": 102030
+          "ce": 224220,
+          "pe": 102120
         },
         {
           "k": 64400,
-          "ce": 216840,
-          "pe": 101400
+          "ce": 216810,
+          "pe": 101220
         }
       ],
       "tilt": 1.15,
@@ -1437,7 +1437,7 @@
       },
       {
         "date": "2026-12-18",
-        "close": 83912.12
+        "close": 83654.4
       }
     ]
   },
@@ -1828,10 +1828,10 @@
         "kind": "live footprint"
       },
       "SENSEX": {
-        "exp": 83912,
-        "low": 83241,
-        "high": 84583,
-        "band": 671,
+        "exp": 83654,
+        "low": 82985,
+        "high": 84323,
+        "band": 669,
         "bandPct": 0.8,
         "conf": 47,
         "kind": "uncertainty cone"
@@ -1860,10 +1860,10 @@
         "kind": "expiry pin"
       },
       "SENSEX": {
-        "exp": 83912,
-        "low": 82963,
-        "high": 84861,
-        "band": 949,
+        "exp": 83654,
+        "low": 82708,
+        "high": 84600,
+        "band": 946,
         "bandPct": 1.1,
         "conf": 47,
         "kind": "uncertainty cone"
@@ -1892,10 +1892,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83912,
-        "low": 82749,
-        "high": 85075,
-        "band": 1163,
+        "exp": 83654,
+        "low": 82495,
+        "high": 84813,
+        "band": 1159,
         "bandPct": 1.4,
         "conf": 46,
         "kind": "uncertainty cone"
@@ -1924,10 +1924,10 @@
         "kind": "expiry pin"
       },
       "SENSEX": {
-        "exp": 83912,
-        "low": 82569,
-        "high": 85255,
-        "band": 1343,
+        "exp": 83654,
+        "low": 82316,
+        "high": 84992,
+        "band": 1338,
         "bandPct": 1.6,
         "conf": 46,
         "kind": "uncertainty cone"
@@ -1956,10 +1956,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83912,
-        "low": 82411,
-        "high": 85413,
-        "band": 1501,
+        "exp": 83654,
+        "low": 82158,
+        "high": 85150,
+        "band": 1496,
         "bandPct": 1.8,
         "conf": 45,
         "kind": "uncertainty cone"
@@ -1988,10 +1988,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83912,
-        "low": 82268,
-        "high": 85556,
-        "band": 1644,
+        "exp": 83654,
+        "low": 82015,
+        "high": 85293,
+        "band": 1639,
         "bandPct": 2,
         "conf": 44,
         "kind": "uncertainty cone"
@@ -2020,10 +2020,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83912,
-        "low": 82136,
-        "high": 85688,
-        "band": 1776,
+        "exp": 83654,
+        "low": 81883,
+        "high": 85425,
+        "band": 1771,
         "bandPct": 2.1,
         "conf": 44,
         "kind": "uncertainty cone"
@@ -2052,10 +2052,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83912,
-        "low": 82013,
-        "high": 85811,
-        "band": 1899,
+        "exp": 83654,
+        "low": 81761,
+        "high": 85547,
+        "band": 1893,
         "bandPct": 2.3,
         "conf": 43,
         "kind": "uncertainty cone"
@@ -2084,10 +2084,10 @@
         "kind": "uncertainty cone"
       },
       "SENSEX": {
-        "exp": 83912,
-        "low": 81898,
-        "high": 85926,
-        "band": 2014,
+        "exp": 83654,
+        "low": 81646,
+        "high": 85662,
+        "band": 2008,
         "bandPct": 2.4,
         "conf": 43,
         "kind": "uncertainty cone"
@@ -2439,7 +2439,7 @@
   "histHitRate": 40,
   "hitRate": 83,
   "resolved": 6,
-  "updatedAt": "2026-12-18T10:30:56.013Z",
+  "updatedAt": "2026-12-19T10:30:49.380Z",
   "dirHitRate": 25,
   "dirResolved": 4,
   "regimeAcc": {
